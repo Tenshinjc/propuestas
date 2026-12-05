@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Isidre Calzados | The Shoemaker</title>
+<meta name="description" content="Calzados de cuero hechos a mano y a medida en Paraguay: réplicas, modelos desde una foto, talles especiales hasta el 50 y asesoramiento para la industria del calzado.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tenshinjc.github.io/propuestas/isidre/">
+<meta property="og:image" content="https://tenshinjc.github.io/propuestas/isidre/vista-previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:title" content="Isidre Calzados | The Shoemaker">
+<meta property="og:description" content="Calzados de cuero hechos a mano y a medida en Paraguay: réplicas, modelos desde una foto, talles especiales hasta el 50 y asesoramiento para la industria del calzado.">
+<meta name="theme-color" content="#16130F">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+<style>
+  :root{
+    --negro:#16130F; --carbon:#221E19; --carbon-2:#2C2721;
+    --oro:#E9B824; --hueso:#EFE8DA; --hueso-2:#E3D9C6; --cuero:#8B4A2B;
+    --gris:#B3A893; --tinta:#1D1915; --tinta-2:#5E554A;
+    --cond:'Barlow Condensed','Arial Narrow',sans-serif;
+    --sans:'Barlow',system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--hueso);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  svg{display:block}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--oro);outline-offset:3px}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding-left:24px;padding-right:24px}
+  .seccion{padding-top:clamp(72px,10vw,120px);padding-bottom:clamp(72px,10vw,120px)}
+  h1,h2,h3{font-family:var(--cond);font-weight:700;text-transform:uppercase;letter-spacing:.005em;margin:0;line-height:.95}
+  h2{font-size:clamp(40px,5.4vw,72px)}
+  .intro{max-width:48ch;font-size:18px;color:var(--tinta-2);margin:18px 0 0}
+  .oscuro{background:var(--negro);color:var(--hueso)}
+  .oscuro .intro{color:var(--gris)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border:2px solid transparent;font-family:var(--cond);font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;cursor:pointer;transition:background-color .15s,color .15s}
+  .btn svg{width:20px;height:20px}
+  .btn-oro{background:var(--oro);color:var(--negro)}
+  .btn-oro:hover{background:#F5C93C}
+  .btn-linea{border-color:var(--hueso);color:var(--hueso)}
+  .btn-linea:hover{background:var(--hueso);color:var(--negro)}
+
+  /* Encabezado + hero */
+  .hero-zona{background-color:var(--negro);background-image:linear-gradient(rgba(239,232,218,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(239,232,218,.05) 1px,transparent 1px);background-size:32px 32px;color:var(--hueso)}
+  .barra{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:20px;padding-bottom:20px}
+  .marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .marca .sello{width:44px;height:44px;border-radius:50%;background:var(--oro);color:var(--negro);display:grid;place-items:center;font-family:var(--cond);font-weight:700;font-size:20px}
+  .marca b{display:block;font-family:var(--cond);font-weight:700;font-size:22px;letter-spacing:.06em;text-transform:uppercase;line-height:1}
+  .marca small{display:block;font-size:12.5px;color:var(--gris);letter-spacing:.1em;text-transform:uppercase;margin-top:3px}
+  .nav{display:flex;align-items:center;gap:26px}
+  .nav a:not(.btn){text-decoration:none;font-size:15px;color:var(--gris)}
+  .nav a:not(.btn):hover{color:var(--hueso)}
+  .nav .btn{min-height:42px;padding:8px 18px;font-size:17px;white-space:nowrap}
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:40px;padding-bottom:88px}
+  .hero h1{font-size:clamp(54px,7.4vw,104px)}
+  .hero h1 span{color:var(--oro)}
+  .hero p{max-width:44ch;font-size:19px;color:var(--gris);margin:24px 0 32px}
+  .acciones{display:flex;flex-wrap:wrap;gap:12px}
+  .plano{width:100%;height:auto}
+  .plano text{font-family:var(--cond);font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+
+  /* Servicios */
+  .servicios{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:52px;border-top:2px solid var(--tinta)}
+  .servicio{padding:26px 24px 8px 0;border-right:1px solid var(--hueso-2)}
+  .servicio + .servicio{padding-left:24px}
+  .servicio:last-child{border-right:0}
+  .servicio svg{width:40px;height:40px;color:var(--cuero);margin-bottom:18px}
+  .servicio h3{font-size:30px;margin-bottom:10px}
+  .servicio p{margin:0;color:var(--tinta-2);font-size:16px}
+
+  /* Proceso */
+  .proceso{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;position:relative}
+  .proceso::before{content:"";position:absolute;left:24px;right:24px;top:24px;border-top:2px dashed rgba(233,184,36,.55)}
+  .proceso li{position:relative}
+  .proceso .num{width:48px;height:48px;border-radius:50%;background:var(--oro);color:var(--negro);display:grid;place-items:center;font-family:var(--cond);font-weight:700;font-size:24px;box-shadow:0 0 0 8px var(--negro)}
+  .proceso h3{font-size:26px;margin:22px 0 8px}
+  .proceso p{margin:0;font-size:16px;color:var(--gris)}
+
+  /* Talles y medida */
+  .medida{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start}
+  .talles{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;margin:32px 0 10px}
+  .talles span{display:grid;place-items:center;height:46px;border:1px solid var(--hueso-2);background:#F6F1E6;font-family:var(--cond);font-weight:700;font-size:20px;color:var(--tinta-2)}
+  .talles span.raro{background:var(--tinta);color:var(--oro);border-color:var(--tinta)}
+  .leyenda{font-size:14.5px;color:var(--tinta-2);display:flex;align-items:center;gap:10px}
+  .leyenda i{width:14px;height:14px;background:var(--tinta);display:inline-block}
+  .pie-guia{display:grid;grid-template-columns:150px 1fr;gap:28px;align-items:center;background:#F6F1E6;border:1px solid var(--hueso-2);padding:28px}
+  .pie-guia svg{width:100%;height:auto}
+  .pie-guia ol{margin:0;padding-left:20px;display:grid;gap:10px;font-size:16px;color:var(--tinta-2)}
+  .pie-guia ol strong{color:var(--tinta)}
+
+  /* Industria */
+  .industria{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+  .ind-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .ind{border:1px solid rgba(239,232,218,.18);padding:24px 20px}
+  .ind h3{font-size:28px;color:var(--oro);margin-bottom:10px}
+  .ind p{margin:0;font-size:16px;color:var(--gris)}
+  .industria .btn{margin-top:30px}
+
+  /* Historia */
+  .historia{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px)}
+  .linea-tiempo{list-style:none;margin:0;padding:0;border-left:2px solid var(--tinta)}
+  .linea-tiempo li{position:relative;padding:0 0 28px 28px}
+  .linea-tiempo li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;background:var(--oro);border:2px solid var(--tinta)}
+  .linea-tiempo b{display:block;font-family:var(--cond);font-size:26px;text-transform:uppercase;line-height:1.1}
+  .linea-tiempo span{color:var(--tinta-2);font-size:16px}
+
+  /* Cotizador */
+  .cotizar{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:start}
+  .form{background:var(--carbon);border:1px solid rgba(239,232,218,.14);padding:clamp(22px,3vw,34px)}
+  .campo{display:grid;gap:7px;margin-bottom:18px}
+  .campo label{font-size:14.5px;font-weight:600;color:var(--hueso)}
+  .form input,.form select,.form textarea{width:100%;padding:12px 14px;border:1px solid rgba(239,232,218,.22);background:var(--negro);color:var(--hueso);font:inherit;font-size:16px}
+  .form input,.form select{height:50px}
+  .form textarea{min-height:96px;resize:vertical}
+  .form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--oro);outline-offset:0;border-color:var(--oro)}
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form .btn{width:100%}
+  .aviso{display:none;margin:14px 0 0;font-size:14.5px;color:var(--oro)}
+  .aviso.ver{display:block}
+  .ubic{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:var(--oro);font-weight:600;text-decoration:none}
+  .ubic svg{width:18px;height:18px}
+
+  /* Preguntas */
+  .faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px)}
+  details{border-bottom:1px solid var(--hueso-2)}
+  details:first-of-type{border-top:2px solid var(--tinta)}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-family:var(--cond);font-size:26px;font-weight:700;text-transform:uppercase;line-height:1.1}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:30px;color:var(--cuero);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin:0 0 22px;color:var(--tinta-2);max-width:60ch}
+
+  .pie-sitio{background:var(--negro);color:var(--gris);padding:34px 0 40px;font-size:14px}
+  .pie-sitio .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  .pie-sitio a{color:var(--hueso)}
+  .flotante{display:none}
+
+  @media (max-width:980px){
+    .hero,.medida,.industria,.historia,.cotizar,.faq{grid-template-columns:1fr}
+    .servicios{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .servicio{border-right:0;border-bottom:1px solid var(--hueso-2);padding:24px 16px 24px 0}
+    .servicio + .servicio{padding-left:0}
+    .proceso{grid-template-columns:1fr;gap:26px}
+    .proceso::before{left:23px;right:auto;top:24px;bottom:24px;border-top:0;border-left:2px dashed rgba(233,184,36,.55)}
+    .proceso li{display:grid;grid-template-columns:48px 1fr;column-gap:20px}
+    .proceso h3{margin:8px 0 6px}
+    .proceso p{grid-column:2}
+    .ind-lista{grid-template-columns:1fr}
+  }
+  @media (max-width:720px){
+    .nav a:not(.btn){display:none}
+    .flotante{display:flex;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;width:58px;height:58px;border-radius:50%;background:var(--oro);color:var(--negro);align-items:center;justify-content:center;box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
+    .flotante svg{width:26px;height:26px}
+  }
+  @media (max-width:560px){
+    .wrap{padding-left:20px;padding-right:20px}
+    .marca small{display:none}
+    .marca b{font-size:19px}
+    .nav .btn{padding:8px 12px;font-size:15px}
+    .servicios{grid-template-columns:1fr}
+    .talles{grid-template-columns:repeat(6,1fr)}
+    .pie-guia{grid-template-columns:1fr}
+    .pie-guia svg{max-width:130px}
+    .dos{grid-template-columns:1fr}
+    .acciones .btn{flex:1 1 100%}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="hero-zona">
+  <header class="wrap barra">
+    <a class="marca" href="#" aria-label="Isidre Calzados, inicio">
+      <span class="sello" aria-hidden="true">JI</span>
+      <span><b>Isidre Calzados</b><small>The Shoemaker</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicios">Qué hacemos</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#industria">Para la industria</a>
+      <a class="btn btn-oro" href="#cotizar">Cotizá tu par</a>
+    </nav>
+  </header>
+
+  <section class="wrap hero">
+    <div>
+      <h1>Si existe en una foto, <span>lo hacemos a tu medida.</span></h1>
+      <p>Calzados de cuero hechos a mano en Paraguay: réplicas de tu par favorito, modelos a pedido y talles especiales hasta el 50.</p>
+      <div class="acciones">
+        <a class="btn btn-oro" href="#cotizar">Cotizá tu par</a>
+        <a class="btn btn-linea" href="#proceso">Cómo trabajamos</a>
+      </div>
+    </div>
+    <svg class="plano" viewBox="0 0 560 420" aria-hidden="true">
+      <g fill="none" stroke="#E9B824" stroke-width="2" stroke-linejoin="round">
+        <path d="M92 300 L96 92 Q150 84 214 94 C220 150 236 182 268 200 C320 226 400 236 462 252 C492 260 506 278 502 302 L500 312 L92 312 Z"/>
+        <path d="M86 312 L506 312 L504 326 Q300 333 88 326 Z"/>
+        <path d="M90 326 L92 346 L156 346 L160 328"/>
+        <path d="M96 92 L84 68 L104 64 L112 92"/>
+        <path d="M150 104 Q176 170 166 270" opacity=".7"/>
+        <path d="M108 298 L111 106 M206 106 C212 158 230 194 262 212 C316 240 398 250 456 266 C482 274 492 288 490 300" stroke-dasharray="5 6" stroke-width="1.4" opacity=".8"/>
+      </g>
+      <g stroke="#EFE8DA" stroke-opacity=".55" stroke-width="1.2" fill="none">
+        <path d="M88 378 L506 378 M88 370 L88 386 M506 370 L506 386"/>
+        <path d="M96 378 l8 -4 v8 z M498 378 l-8 -4 v8 z" fill="#EFE8DA" fill-opacity=".55"/>
+        <path d="M42 92 L42 312 M34 92 L50 92 M34 312 L50 312"/>
+        <path d="M42 100 l-4 8 h8 z M42 304 l-4 -8 h8 z" fill="#EFE8DA" fill-opacity=".55"/>
+        <path d="M468 232 L520 190 L540 190" stroke-dasharray="3 4"/>
+      </g>
+      <text x="297" y="404" text-anchor="middle" font-size="15" fill="#EFE8DA" fill-opacity=".75">Largo de horma a tu medida</text>
+      <text x="26" y="202" text-anchor="middle" font-size="15" fill="#EFE8DA" fill-opacity=".75" transform="rotate(-90 26 202)">Altura de caña</text>
+      <text x="544" y="184" text-anchor="end" font-size="16" fill="#E9B824">Talles hasta el 50</text>
+      <text x="300" y="58" text-anchor="middle" font-size="13" fill="#EFE8DA" fill-opacity=".45">Modelo: bota corta en cuero vacuno</text>
+    </svg>
+  </section>
+</div>
+
+<main>
+  <section class="seccion" id="servicios">
+    <div class="wrap">
+      <h2>Cuatro formas de pedir tu par.</h2>
+      <p class="intro">Cada calzado se fabrica sobre una horma pensada para tu pie, con cuero y mano de obra paraguaya.</p>
+      <div class="servicios">
+        <article class="servicio">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 28h28v4H6z"/><path d="M8 28c0-8 4-14 12-14h4c4 0 6 6 10 14"/><path d="M27 6l4 4-4 4M31 10H22"/></svg>
+          <h3>Réplicas</h3>
+          <p>¿Se gastó tu par favorito? Lo copiamos fiel al original, aunque esté muy usado.</p>
+        </article>
+        <article class="servicio">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="9" width="30" height="22" rx="2"/><circle cx="14" cy="17" r="3"/><path d="M5 27l9-7 7 5 5-4 9 7"/></svg>
+          <h3>Desde una foto</h3>
+          <p>Mandanos la imagen del modelo que te gusta y lo desarrollamos en cuero.</p>
+        </article>
+        <article class="servicio">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 30h32M8 30v-4M14 30v-6M20 30v-4M26 30v-6M32 30v-4"/><path d="M20 6v14M15 15l5 5 5-5"/></svg>
+          <h3>Talles especiales</h3>
+          <p>Hasta el talle 50 y pies con necesidades particulares, como juanetes o pie ancho.</p>
+        </article>
+        <article class="servicio">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4h10v18c4 2 12 3 14 6v4H8V8z"/><path d="M8 32h28" /></svg>
+          <h3>Botas y casuales</h3>
+          <p>Botas, botines de caña corta y modelos casuales. Casuales desde Gs. 300.000.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion oscuro" id="proceso">
+    <div class="wrap">
+      <h2>De la foto al par terminado.</h2>
+      <p class="intro">Así trabajamos cada pedido, paso a paso y con vos al tanto.</p>
+      <ol class="proceso">
+        <li><span class="num">1</span><h3>Foto o modelo</h3><p>Nos mandás la foto, el calzado a copiar o la idea que tenés.</p></li>
+        <li><span class="num">2</span><h3>Tus medidas</h3><p>Te guiamos para medir tu pie, o lo medimos en la fábrica.</p></li>
+        <li><span class="num">3</span><h3>Horma y moldería</h3><p>Ajustamos la horma y desarrollamos el molde del modelo.</p></li>
+        <li><span class="num">4</span><h3>Corte y armado</h3><p>Cortamos el cuero y armamos el calzado a mano.</p></li>
+        <li><span class="num">5</span><h3>Entrega</h3><p>Lo retirás en la fábrica o te lo enviamos.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="wrap medida">
+      <div>
+        <h2>Tu talle existe.</h2>
+        <p class="intro">Trabajamos todos los talles, también los que no se consiguen en las tiendas. Tenemos horma propia hasta el talle 50.</p>
+        <div class="talles" aria-label="Talles del 34 al 50">
+          <span>34</span><span>35</span><span>36</span><span>37</span><span>38</span><span>39</span><span>40</span><span>41</span><span>42</span><span>43</span><span>44</span><span class="raro">45</span><span class="raro">46</span><span class="raro">47</span><span class="raro">48</span><span class="raro">49</span><span class="raro">50</span><span class="raro">+</span>
+        </div>
+        <p class="leyenda"><i></i>Talles difíciles de conseguir, que hacemos a medida.</p>
+      </div>
+      <div class="pie-guia">
+        <svg viewBox="0 0 140 300" aria-hidden="true">
+          <path d="M70 18 C98 18 112 52 112 96 C112 140 104 160 104 196 C104 246 92 284 66 284 C42 284 34 252 36 212 C38 176 30 150 30 104 C30 52 44 18 70 18 Z" fill="#EFE8DA" stroke="#1D1915" stroke-width="2.5"/>
+          <g fill="none" stroke="#8B4A2B" stroke-width="2"><path d="M124 18 V284 M118 18 H130 M118 284 H130"/><path d="M30 120 H112" stroke-dasharray="4 4"/></g>
+          <text x="134" y="156" font-family="Barlow Condensed, sans-serif" font-size="14" fill="#8B4A2B" transform="rotate(90 134 156)" text-anchor="middle">LARGO</text>
+          <text x="71" y="112" font-family="Barlow Condensed, sans-serif" font-size="13" fill="#8B4A2B" text-anchor="middle">ANCHO</text>
+        </svg>
+        <div>
+          <h3 style="font-size:28px;margin-bottom:12px">Cómo medir tu pie</h3>
+          <ol>
+            <li>Parate descalzo sobre una hoja, apoyado contra la pared.</li>
+            <li>Marcá el talón y la punta del dedo más largo, y medí en centímetros.</li>
+            <li>Medí también la parte más ancha del pie.</li>
+            <li><strong>Mandanos las dos medidas</strong> junto con la foto del modelo.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion oscuro" id="industria">
+    <div class="wrap industria">
+      <div>
+        <h2>Para la industria del calzado.</h2>
+        <p class="intro">Si tenés una fábrica o una marca, te ayudamos a desarrollar productos con la técnica de una fábrica y la precisión de un modelista.</p>
+        <a class="btn btn-oro" href="#" data-wa="Hola, Isidre. Tengo una fábrica o marca de calzado y quiero consultar por asesoramiento.">Consultar asesoramiento</a>
+      </div>
+      <div class="ind-lista">
+        <article class="ind"><h3>Moldería</h3><p>Desarrollo de moldes para nuevos modelos, listos para producir.</p></article>
+        <article class="ind"><h3>Escalas</h3><p>Escalado de moldes a toda la curva de talles.</p></article>
+        <article class="ind"><h3>Asesoramiento</h3><p>Desarrollo de producto y mejora de procesos de fabricación.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="wrap historia">
+      <div>
+        <h2>Juan Isidre, zapatero.</h2>
+        <p class="intro">Aprendió el oficio desde cero en una fábrica y lo convirtió en su forma de vida. Hoy muestra cada proceso en redes, para que sepas cómo se hace lo que vas a usar.</p>
+      </div>
+      <ol class="linea-tiempo">
+        <li><b>2006</b><span>Empieza como aprendiz en una fábrica de calzados en Buenos Aires.</span></li>
+        <li><b>Formación</b><span>Estudia dos años de modelaje de calzado en el Instituto Italiano San Cristóbal.</span></li>
+        <li><b>Fábricas</b><span>Trabaja como modelista y en producción en distintas fábricas.</span></li>
+        <li><b>2021</b><span>Nace Isidre Calzados: calzados a medida, hechos a mano en Paraguay.</span></li>
+        <li><b>Hoy</b><span>Más de 50.000 personas siguen en Instagram cómo se hace cada par.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="seccion oscuro" id="cotizar">
+    <div class="wrap cotizar">
+      <div>
+        <h2>Cotizá tu par.</h2>
+        <p class="intro">Completá estos datos y se arma tu mensaje. Al enviarlo se copia y se abre nuestro WhatsApp: pegalo en el chat y adjuntá la foto del modelo.</p>
+        <a class="ubic" href="https://acortar.link/qiEzS9" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          Cómo llegar a la fábrica
+        </a>
+      </div>
+      <form class="form" id="form-cotizar">
+        <div class="campo">
+          <label for="f-tipo">Qué necesitás</label>
+          <select id="f-tipo" name="tipo">
+            <option>Réplica de un calzado que ya tengo</option>
+            <option>Un modelo que vi en una foto</option>
+            <option>Talle especial o pie con necesidades particulares</option>
+            <option>Botas o modelo casual</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="f-desc">Contanos el modelo</label>
+          <textarea id="f-desc" name="desc" placeholder="Ej.: sandalia de cuero marrón, igual a la de la foto" required></textarea>
+        </div>
+        <div class="dos">
+          <div class="campo">
+            <label for="f-talle">Talle</label>
+            <select id="f-talle" name="talle"></select>
+          </div>
+          <div class="campo">
+            <label for="f-ciudad">Ciudad</label>
+            <input id="f-ciudad" name="ciudad" placeholder="Ej.: Luque" required>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="f-nombre">Tu nombre</label>
+          <input id="f-nombre" name="nombre" autocomplete="name" required>
+        </div>
+        <button class="btn btn-oro" type="submit">Copiar mensaje y abrir WhatsApp</button>
+        <p class="aviso" id="aviso" role="status">Mensaje copiado. Pegalo en el chat de WhatsApp y adjuntá la foto.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="seccion" id="preguntas">
+    <div class="wrap faq">
+      <div>
+        <h2>Preguntas frecuentes.</h2>
+        <p class="intro">Si tu caso es distinto, escribinos: casi todo se puede hacer a medida.</p>
+      </div>
+      <div>
+        <details><summary>¿Cuánto cuesta un par?</summary><p>Los modelos casuales arrancan en Gs. 300.000. Las botas y las réplicas se cotizan según el modelo, el cuero y el trabajo que lleva cada uno.</p></details>
+        <details><summary>¿Alcanza con una foto?</summary><p>Sí. Con una foto clara del modelo y tus medidas podemos cotizar. Si es una réplica, también nos sirve ver el calzado original.</p></details>
+        <details><summary>¿Hacen talles grandes?</summary><p>Sí, trabajamos todos los talles y tenemos horma propia hasta el 50. También adaptamos el calzado a pies con juanetes o pie ancho.</p></details>
+        <details><summary>¿Hacen envíos?</summary><p>Sí. Podés retirar en la fábrica o pedir el envío. Te pasamos el costo según tu ciudad.</p></details>
+        <details><summary>¿Cuánto tarda mi pedido?</summary><p>Depende del modelo y de la cantidad de pedidos en curso. Te confirmamos el plazo junto con la cotización.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie-sitio">
+  <div class="wrap">
+    <span>Isidre Calzados, fábrica de calzado en Paraguay</span>
+    <span><a href="https://www.instagram.com/isidrecalzados/" target="_blank" rel="noopener">@isidrecalzados</a></span>
+    <span>Propuesta de diseño</span>
+  </div>
+</footer>
+
+<a class="flotante" href="#" data-wa="Hola, Isidre. Quiero cotizar un calzado." aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3.5 21l1.5-4.9A8.5 8.5 0 1 1 21 12z"/></svg></a>
+
+<script>
+  // El WhatsApp de Isidre está detrás de un enlace corto (wa.link), que no acepta texto precargado:
+  // por eso el mensaje se copia y se abre el chat.
+  const WA_LINK = 'https://wa.link/yyomx4';
+  async function enviar(msg){
+    try { await navigator.clipboard.writeText(msg); } catch (e) {}
+    window.open(WA_LINK, '_blank', 'noopener');
+  }
+  document.querySelectorAll('[data-wa]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); enviar(a.dataset.wa); }));
+
+  const talle = document.getElementById('f-talle');
+  ['No sé todavía'].concat(Array.from({length:17}, (_, i) => String(34 + i))).forEach(t => {
+    const o = document.createElement('option'); o.textContent = t; talle.appendChild(o);
+  });
+  talle.value = '40';
+
+  document.getElementById('form-cotizar').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    const msg = `Hola, Isidre. Quiero cotizar un par.\n\n` +
+      `Pedido: ${d.get('tipo')}\nModelo: ${d.get('desc').trim()}\nTalle: ${d.get('talle')}\n` +
+      `Ciudad: ${d.get('ciudad').trim()}\nNombre: ${d.get('nombre').trim()}\n\nTe mando la foto del modelo.`;
+    document.getElementById('aviso').classList.add('ver');
+    enviar(msg);
+  });
+</script>
+</body>
+</html>

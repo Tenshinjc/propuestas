@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Artemisa Personalizados | Regalos que guardan una historia</title>
+<meta name="description" content="Relicarios, pulseras, dijes, llaveros y juegos de mate grabados con tu foto, tu frase o una fecha. Hechos en Asunción, con envíos a todo el país.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tenshinjc.github.io/propuestas/artemisa/">
+<meta property="og:image" content="https://tenshinjc.github.io/propuestas/artemisa/vista-previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:title" content="Artemisa Personalizados | Regalos que guardan una historia">
+<meta property="og:description" content="Relicarios, pulseras, dijes, llaveros y juegos de mate grabados con tu foto, tu frase o una fecha. Hechos en Asunción, con envíos a todo el país.">
+<meta name="theme-color" content="#FBF8F3">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/cormorant-garamond@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/jost@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/great-vibes@5/400.css">
+<style>
+  :root{
+    --marfil:#FBF8F3; --papel:#F3ECE2; --rubor:#EADBD2;
+    --cafe:#33261F; --cafe-2:#6E5D52; --linea:#E3D7CB;
+    --oro:#B08A4E; --oro-txt:#8A6830;
+    --serif:'Cormorant Garamond Variable','Cormorant Garamond',Georgia,serif;
+    --sans:'Jost Variable','Jost',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --script:'Great Vibes',cursive;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--marfil);color:var(--cafe);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  svg{display:block}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--oro-txt);outline-offset:3px;border-radius:4px}
+  .wrap{width:100%;max-width:1160px;margin:0 auto;padding-left:24px;padding-right:24px}
+  .seccion{padding-top:clamp(72px,10vw,124px);padding-bottom:clamp(72px,10vw,124px)}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;margin:0}
+  h2{font-size:clamp(36px,4.6vw,56px);line-height:1.05}
+  .intro{max-width:46ch;color:var(--cafe-2);font-size:18px;margin:16px 0 0}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 26px;border-radius:999px;border:1px solid transparent;font:inherit;font-size:16px;font-weight:500;letter-spacing:.01em;text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s}
+  .btn svg{width:19px;height:19px}
+  .btn-cafe{background:var(--cafe);color:var(--marfil)}
+  .btn-cafe:hover{background:#4A382E}
+  .btn-linea{border-color:var(--cafe);color:var(--cafe)}
+  .btn-linea:hover{background:rgba(51,38,31,.05)}
+
+  /* Encabezado */
+  .barra{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;padding-bottom:22px}
+  .marca{text-decoration:none;display:flex;align-items:baseline;gap:10px}
+  .marca b{font-family:var(--serif);font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1}
+  .marca span{font-size:13px;color:var(--cafe-2);letter-spacing:.04em}
+  .nav{display:flex;align-items:center;gap:28px;font-size:15px}
+  .nav a:not(.btn){text-decoration:none;color:var(--cafe-2)}
+  .nav a:not(.btn):hover{color:var(--cafe)}
+  .nav .btn{min-height:42px;padding:9px 20px;font-size:15px}
+
+  /* Hero */
+  .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding-top:28px;padding-bottom:72px}
+  .hero h1{font-size:clamp(50px,7vw,96px);line-height:.98;font-weight:500}
+  .hero p{max-width:42ch;font-size:19px;color:var(--cafe-2);margin:26px 0 34px}
+  .acciones{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-arte{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:center}
+  .hero-arte .luna{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 62% 40%,#F6EDE3 0 55%,transparent 56%),radial-gradient(circle at 50% 50%,var(--rubor) 0 58%,transparent 59%)}
+  .hero-arte svg{position:relative;width:100%;height:100%}
+  .datos{display:flex;flex-wrap:wrap;gap:10px 28px;margin:40px 0 0;padding:0;list-style:none;font-size:15px;color:var(--cafe-2)}
+  .datos li{display:flex;align-items:center;gap:8px}
+  .datos svg{width:18px;height:18px;color:var(--oro-txt)}
+
+  /* Personalizador */
+  .taller{background:var(--papel)}
+  .taller-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;margin-top:48px}
+  .vista{background:var(--marfil);border-radius:28px;aspect-ratio:1/1;display:grid;place-items:center;padding:24px;position:relative}
+  .vista svg{width:100%;height:100%;max-width:440px}
+  .vista .nota{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:13px;color:var(--cafe-2)}
+  .controles{display:grid;gap:26px}
+  .grupo-ctl label,.grupo-ctl legend{display:block;font-size:14px;font-weight:500;margin-bottom:10px;padding:0}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  .opciones{display:flex;flex-wrap:wrap;gap:8px}
+  .opcion{position:relative}
+  .opcion input{position:absolute;opacity:0;pointer-events:none}
+  .opcion span{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 16px;border:1px solid var(--linea);border-radius:999px;background:var(--marfil);font-size:15px;cursor:pointer;transition:border-color .15s,background-color .15s}
+  .opcion input:checked + span{border-color:var(--cafe);background:var(--cafe);color:var(--marfil)}
+  .opcion input:focus-visible + span{outline:2px solid var(--oro-txt);outline-offset:2px}
+  .muestra{width:16px;height:16px;border-radius:50%;border:1px solid rgba(0,0,0,.12)}
+  .campo-txt{width:100%;min-height:50px;padding:12px 16px;border:1px solid var(--linea);border-radius:14px;background:var(--marfil);font:inherit;font-size:17px;color:var(--cafe)}
+  .campo-txt:focus{outline:2px solid rgba(138,104,48,.35);border-color:var(--oro-txt)}
+  .dos{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+  .ayuda{font-size:13px;color:var(--cafe-2);margin-top:6px}
+
+  /* Regalos */
+  .regalos-cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+  .grilla{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;margin-top:48px}
+  .regalo{display:flex;flex-direction:column}
+  .regalo .ilus{aspect-ratio:4/3;border-radius:22px;background:var(--rubor);display:grid;place-items:center}
+  .regalo:nth-child(3n+2) .ilus{background:#E9E1D3}
+  .regalo:nth-child(3n) .ilus{background:#E4D8D6}
+  .regalo .ilus svg{width:46%;height:auto;color:var(--cafe)}
+  .regalo h3{font-size:27px;margin:18px 0 6px;line-height:1.15}
+  .regalo p{margin:0;color:var(--cafe-2);font-size:16px;flex:1}
+  .regalo .pie{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid var(--linea)}
+  .precio{font-size:15px;color:var(--cafe)}
+  .precio small{display:block;font-size:12.5px;color:var(--cafe-2)}
+  .consultar{font-size:15px;font-weight:500;color:var(--oro-txt);text-decoration:none;white-space:nowrap}
+  .consultar:hover{text-decoration:underline;text-underline-offset:4px}
+
+  /* Cómo pedir */
+  .pasos{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;counter-reset:paso}
+  .pasos li{counter-increment:paso;border-top:1px solid var(--cafe);padding-top:18px}
+  .pasos li::before{content:counter(paso);display:block;font-family:var(--serif);font-size:44px;line-height:1;color:var(--oro);margin-bottom:12px}
+  .pasos h3{font-size:24px;margin-bottom:6px}
+  .pasos p{margin:0;color:var(--cafe-2);font-size:16px}
+
+  /* Empresas */
+  .empresas{background:var(--cafe);color:var(--marfil)}
+  .empresas-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+  .empresas .intro{color:#D9CBBE}
+  .lista-emp{list-style:none;margin:0;padding:0;display:grid;gap:0}
+  .lista-emp li{display:grid;grid-template-columns:28px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid rgba(251,248,243,.16)}
+  .lista-emp li:first-child{border-top:1px solid rgba(251,248,243,.16)}
+  .lista-emp svg{width:24px;height:24px;color:#D8B77E;margin-top:4px}
+  .lista-emp b{display:block;font-family:var(--serif);font-size:25px;font-weight:500}
+  .lista-emp span{color:#D9CBBE;font-size:16px}
+  .empresas .btn{margin-top:32px;background:var(--marfil);color:var(--cafe)}
+
+  /* Preguntas */
+  .faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px)}
+  details{border-bottom:1px solid var(--linea)}
+  details:first-of-type{border-top:1px solid var(--linea)}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-family:var(--serif);font-size:24px;font-weight:500;line-height:1.25}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"";flex:none;width:12px;height:12px;background:linear-gradient(var(--cafe),var(--cafe)) center/100% 1.5px no-repeat,linear-gradient(var(--cafe),var(--cafe)) center/1.5px 100% no-repeat;transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin:0 0 22px;color:var(--cafe-2);max-width:60ch}
+
+  /* Cierre */
+  .cierre{background:var(--rubor);text-align:center}
+  .cierre h2{max-width:16ch;margin:0 auto}
+  .cierre p{margin:18px auto 30px;max-width:46ch;color:var(--cafe-2)}
+  .pie-sitio{padding:36px 0 40px;font-size:14px;color:var(--cafe-2)}
+  .pie-sitio .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  .pie-sitio a{color:var(--cafe)}
+
+  .flotante{display:none}
+  @media (max-width:960px){
+    .hero,.taller-grid,.empresas-grid,.faq{grid-template-columns:1fr}
+    .hero-arte{max-width:420px}
+    .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .pasos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:720px){
+    .nav a:not(.btn){display:none}
+    .flotante{display:flex;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;width:58px;height:58px;border-radius:50%;background:var(--cafe);color:var(--marfil);align-items:center;justify-content:center;box-shadow:0 10px 24px -10px rgba(51,38,31,.6)}
+    .flotante svg{width:26px;height:26px}
+  }
+  @media (max-width:560px){
+    .wrap{padding-left:20px;padding-right:20px}
+    .marca span{display:none}
+    .grilla,.pasos{grid-template-columns:1fr}
+    .dos{grid-template-columns:1fr}
+    .acciones .btn{flex:1 1 100%}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-dorado" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E6B9"/><stop offset=".45" stop-color="#D6B266"/><stop offset=".7" stop-color="#C39A4C"/><stop offset="1" stop-color="#F3DFA6"/></linearGradient>
+    <linearGradient id="g-plateado" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FA"/><stop offset=".45" stop-color="#C9CDD3"/><stop offset=".7" stop-color="#AEB3BB"/><stop offset="1" stop-color="#EEF0F3"/></linearGradient>
+    <linearGradient id="g-rose" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8DDD3"/><stop offset=".45" stop-color="#DDA593"/><stop offset=".7" stop-color="#C98C79"/><stop offset="1" stop-color="#F5D6CB"/></linearGradient>
+  </defs>
+</svg>
+
+<header class="wrap barra">
+  <a class="marca" href="#" aria-label="Artemisa Personalizados, inicio"><b>Artemisa</b><span>Personalizados</span></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#regalos">Regalos</a>
+    <a href="#personaliza">Personalizá</a>
+    <a href="#empresas">Empresas y eventos</a>
+    <a href="#preguntas">Preguntas</a>
+    <a class="btn btn-cafe" href="#pedir">Hacer un pedido</a>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Regalos que guardan una historia.</h1>
+      <p>Relicarios, pulseras, dijes, llaveros y juegos de mate grabados con tu foto, tu frase o una fecha que importa. Hechos en Asunción, con envíos a todo el país.</p>
+      <div class="acciones">
+        <a class="btn btn-cafe" href="#personaliza">Personalizá el tuyo</a>
+        <a class="btn btn-linea" href="#regalos">Ver los regalos</a>
+      </div>
+      <ul class="datos">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg>Envíos a todo el país</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.5L20 9l-4.5 3.8L17 19l-5-3.2L7 19l1.5-6.2L4 9l5.8-.5z"/></svg>Grabado láser</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>También al exterior</li>
+      </ul>
+    </div>
+    <div class="hero-arte" aria-hidden="true">
+      <div class="luna"></div>
+      <svg viewBox="0 0 400 400">
+        <g stroke="#B08A4E" stroke-width="1.6" fill="none" opacity=".85">
+          <path d="M120 18 L188 70" stroke-dasharray="2 5" stroke-linecap="round"/>
+          <path d="M280 18 L212 70" stroke-dasharray="2 5" stroke-linecap="round"/>
+        </g>
+        <circle cx="200" cy="74" r="11" fill="none" stroke="url(#g-dorado)" stroke-width="5"/>
+        <path d="M200 340 C120 282 62 232 62 162 C62 112 100 82 144 82 C172 82 190 97 200 116 C210 97 228 82 256 82 C300 82 338 112 338 162 C338 232 280 282 200 340 Z" fill="url(#g-dorado)" stroke="#B48B44" stroke-width="2"/>
+        <path d="M200 322 C132 270 82 226 82 164 C82 124 112 100 146 100 C170 100 188 114 200 134 C212 114 230 100 254 100 C288 100 318 124 318 164 C318 226 268 270 200 322 Z" fill="none" stroke="#FFF6DC" stroke-opacity=".55" stroke-width="1.5"/>
+        <text x="200" y="199" text-anchor="middle" font-family="Great Vibes, cursive" font-size="46" fill="#FFF3D0" opacity=".55" transform="translate(0 1.2)">Para siempre</text>
+        <text x="200" y="199" text-anchor="middle" font-family="Great Vibes, cursive" font-size="46" fill="#7A5A1E" opacity=".82">Para siempre</text>
+        <text x="200" y="240" text-anchor="middle" font-family="Jost Variable, sans-serif" font-size="15" letter-spacing="4" fill="#7A5A1E" opacity=".75">12 · 05 · 2026</text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="seccion taller" id="personaliza">
+    <div class="wrap">
+      <h2>Mirá cómo queda antes de pedirlo.</h2>
+      <p class="intro">Escribí un nombre, una frase o una fecha, elegí la pieza y la terminación. Te mandamos esta idea por WhatsApp y armamos el diseño final con vos.</p>
+      <div class="taller-grid">
+        <div class="vista">
+          <svg id="pieza" viewBox="0 0 400 400" role="img" aria-label="Vista previa del grabado"></svg>
+          <p class="nota">Vista de referencia. El grabado final se aprueba con vos.</p>
+        </div>
+        <form class="controles" id="form-pieza">
+          <fieldset class="grupo-ctl">
+            <legend>Pieza</legend>
+            <div class="opciones">
+              <label class="opcion"><input type="radio" name="pieza" value="corazon" checked><span>Relicario corazón</span></label>
+              <label class="opcion"><input type="radio" name="pieza" value="medalla"><span>Medalla</span></label>
+              <label class="opcion"><input type="radio" name="pieza" value="placa"><span>Llavero placa</span></label>
+            </div>
+          </fieldset>
+          <div class="grupo-ctl">
+            <div class="dos">
+              <div>
+                <label for="t1">Nombre o frase</label>
+                <input class="campo-txt" id="t1" name="t1" maxlength="18" value="Mamá">
+              </div>
+              <div>
+                <label for="t2">Fecha <span style="font-weight:400;color:var(--cafe-2)">(opcional)</span></label>
+                <input class="campo-txt" id="t2" name="t2" maxlength="14" value="12.05.2026">
+              </div>
+            </div>
+            <p class="ayuda">Hasta 18 letras en la primera línea. La foto la mandás por WhatsApp.</p>
+          </div>
+          <fieldset class="grupo-ctl">
+            <legend>Letra</legend>
+            <div class="opciones">
+              <label class="opcion"><input type="radio" name="letra" value="script" checked><span style="font-family:var(--script);font-size:21px">Manuscrita</span></label>
+              <label class="opcion"><input type="radio" name="letra" value="clasica"><span style="font-family:var(--serif);font-size:18px;font-weight:600">Clásica</span></label>
+              <label class="opcion"><input type="radio" name="letra" value="moderna"><span style="letter-spacing:.12em;font-size:13px">MODERNA</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="grupo-ctl">
+            <legend>Terminación</legend>
+            <div class="opciones">
+              <label class="opcion"><input type="radio" name="metal" value="dorado" checked><span><i class="muestra" style="background:linear-gradient(135deg,#F6E6B9,#C39A4C)"></i>Dorado</span></label>
+              <label class="opcion"><input type="radio" name="metal" value="plateado"><span><i class="muestra" style="background:linear-gradient(135deg,#F7F8FA,#AEB3BB)"></i>Plateado</span></label>
+              <label class="opcion"><input type="radio" name="metal" value="rose"><span><i class="muestra" style="background:linear-gradient(135deg,#F8DDD3,#C98C79)"></i>Rosé</span></label>
+            </div>
+          </fieldset>
+          <div>
+            <button class="btn btn-cafe" type="submit">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3.5 21l1.5-4.9A8.5 8.5 0 1 1 21 12z"/></svg>
+              Pedir este diseño por WhatsApp
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="regalos">
+    <div class="wrap">
+      <div class="regalos-cab">
+        <div>
+          <h2>Regalos para cada fecha.</h2>
+          <p class="intro">Cumpleaños, Día de la Madre, Día del Maestro, graduaciones o simplemente porque sí.</p>
+        </div>
+      </div>
+      <div class="grilla">
+        <article class="regalo">
+          <div class="ilus"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M44 8l14 22M76 8L62 30" stroke-dasharray="2 4"/><circle cx="60" cy="34" r="4"/><path d="M60 108C36 90 18 76 18 54c0-14 10-22 22-22 9 0 15 5 20 12 5-7 11-12 20-12 12 0 22 8 22 22 0 22-18 36-42 54z"/><path d="M60 98C42 84 28 72 28 55c0-9 6-15 14-15" opacity=".5"/></svg></div>
+          <h3>Relicarios y dijes</h3>
+          <p>Con una foto adentro y un nombre o una fecha grabados afuera.</p>
+          <div class="pie"><span class="precio">Desde Gs. 135.000<small>Precio de referencia</small></span><a class="consultar" href="#" data-producto="Relicarios y dijes">Consultar</a></div>
+        </article>
+        <article class="regalo">
+          <div class="ilus"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="60" cy="58" rx="42" ry="18"/><ellipse cx="60" cy="58" rx="42" ry="18" stroke-dasharray="1 7" transform="translate(0 6)" opacity=".5"/><path d="M60 76v10"/><rect x="48" y="86" width="24" height="16" rx="3"/><path d="M54 94h12" opacity=".6"/></svg></div>
+          <h3>Pulseras</h3>
+          <p>Con iniciales, nombres o la piedra del mes de quien la recibe.</p>
+          <div class="pie"><span class="precio">Consultar precio</span><a class="consultar" href="#" data-producto="Pulseras">Consultar</a></div>
+        </article>
+        <article class="regalo">
+          <div class="ilus"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="34" cy="30" r="14"/><path d="M44 40l10 10"/><path d="M50 46l34 0a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H58a8 8 0 0 1-8-8z"/><circle cx="62" cy="58" r="3"/><path d="M60 74h24M60 84h16" opacity=".55"/><path d="M54 52v46" stroke-dasharray="2 4" opacity=".5"/></svg></div>
+          <h3>Llaveros de cuero</h3>
+          <p>Cuero auténtico con detalles grabados. Un diseño distinto, con personalidad.</p>
+          <div class="pie"><span class="precio">Consultar precio</span><a class="consultar" href="#" data-producto="Llaveros de cuero">Consultar</a></div>
+        </article>
+        <article class="regalo">
+          <div class="ilus"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 44h40v46a10 10 0 0 1-10 10H40a10 10 0 0 1-10-10z"/><path d="M30 52h40" opacity=".5"/><path d="M58 44L74 10"/><path d="M71 16h8"/><path d="M38 70h24M42 78h16" opacity=".55"/><path d="M80 52h12a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6H80" opacity=".0"/><rect x="80" y="40" width="18" height="60" rx="6"/><path d="M80 52h18" opacity=".5"/></svg></div>
+          <h3>Juegos de mate y tereré</h3>
+          <p>Guampas, termos y bombillas grabados con nombre, escudo o logo.</p>
+          <div class="pie"><span class="precio">Consultar precio</span><a class="consultar" href="#" data-producto="Juegos de mate y tereré">Consultar</a></div>
+        </article>
+        <article class="regalo">
+          <div class="ilus"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 12h36v84l-18-12-18 12z"/><circle cx="60" cy="24" r="4"/><path d="M60 28v-0"/><path d="M50 44h20M50 52h20M54 60h12" opacity=".55"/><path d="M60 24c-4 10-10 18-16 24M60 24c4 10 10 18 16 24" opacity="0"/><path d="M60 96v14M56 104l4 6 4-6" opacity=".7"/></svg></div>
+          <h3>Señaladores y souvenirs</h3>
+          <p>Recuerdos grabados para graduaciones, bautismos, cumpleaños y eventos.</p>
+          <div class="pie"><span class="precio">Consultar precio</span><a class="consultar" href="#" data-producto="Señaladores y souvenirs">Consultar</a></div>
+        </article>
+        <article class="regalo">
+          <div class="ilus"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 16l7 16 17 2-13 11 4 17-15-9-15 9 4-17-13-11 17-2z"/><path d="M22 84h76M30 96h60M40 108h40" opacity=".55"/></svg></div>
+          <h3>Flor y piedra del mes</h3>
+          <p>Las colecciones del mes, para regalar algo que no se repite.</p>
+          <div class="pie"><span class="precio">Consultar precio</span><a class="consultar" href="#" data-producto="Flor y piedra del mes">Consultar</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" style="padding-top:0">
+    <div class="wrap">
+      <h2>Cómo hacer tu pedido.</h2>
+      <ol class="pasos">
+        <li><h3>Elegís el regalo</h3><p>Del catálogo o desde el personalizador de esta página.</p></li>
+        <li><h3>Nos mandás la foto o la frase</h3><p>Por WhatsApp, con la mejor resolución que tengas.</p></li>
+        <li><h3>Aprobás el diseño</h3><p>Te mostramos cómo queda antes de grabarlo.</p></li>
+        <li><h3>Te lo enviamos</h3><p>Delivery en Gran Asunción y transportadora al resto del país.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="seccion empresas" id="empresas">
+    <div class="wrap empresas-grid">
+      <div>
+        <h2>Para empresas, colegios y eventos.</h2>
+        <p class="intro">Regalos con el logo de tu marca, recuerdos para graduaciones y grabado en vivo para que tus invitados se lleven algo único.</p>
+        <a class="btn" href="#" data-producto="Presupuesto para empresa o evento">Pedir un presupuesto</a>
+      </div>
+      <ul class="lista-emp">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><div><b>Merchandising con logo</b><span>Termos, guampas, llaveros y más, grabados con la identidad de tu empresa.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M7 10.5V15c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"/></svg><div><b>Graduaciones y colegios</b><span>Señaladores, medallas y recuerdos personalizados por alumno.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg><div><b>Grabado láser en vivo</b><span>Un puesto en tu evento donde cada invitado elige y se lleva su pieza grabada.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M9 3l3 18M15 3l-3 18" opacity=".6"/></svg><div><b>Jewel Bar</b><span>Una barra para armar pulseras y dijes, ideal para cumpleaños y activaciones de marca.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion" id="preguntas">
+    <div class="wrap faq">
+      <div>
+        <h2>Preguntas frecuentes.</h2>
+        <p class="intro">Si no encontrás lo que buscás, escribinos y te respondemos por WhatsApp.</p>
+      </div>
+      <div>
+        <details><summary>¿Hacen envíos al interior?</summary><p>Sí. Hacemos delivery en Gran Asunción y enviamos por transportadora al resto del país. También hicimos envíos al exterior: consultanos por tu ciudad.</p></details>
+        <details><summary>¿Qué foto conviene mandar?</summary><p>Una foto nítida, con buena luz y sin filtros. Si es una foto vieja o impresa, sacale una foto de frente y sin reflejos. Te avisamos si hace falta otra.</p></details>
+        <details><summary>¿Puedo ver el diseño antes del grabado?</summary><p>Sí. Te mandamos una vista previa con la tipografía y la ubicación del texto, y grabamos solo cuando la aprobás.</p></details>
+        <details><summary>¿Cuánto tarda mi pedido?</summary><p>Depende de la pieza y de la cantidad. Te confirmamos el plazo de entrega cuando aprobás el diseño, y en fechas especiales conviene pedir con anticipación.</p></details>
+        <details><summary>¿Hacen pedidos por cantidad?</summary><p>Sí. Para empresas, colegios y eventos armamos un presupuesto según la cantidad y el tipo de pieza.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion cierre" id="pedir">
+    <div class="wrap">
+      <h2>¿Tenés una idea para un regalo?</h2>
+      <p>Contanos para quién es y qué querés grabar. Te ayudamos a elegir la pieza y te mostramos cómo queda.</p>
+      <a class="btn btn-cafe" href="#" data-producto="un regalo personalizado">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3.5 21l1.5-4.9A8.5 8.5 0 1 1 21 12z"/></svg>
+        Escribir al 0987 222 100
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="pie-sitio">
+  <div class="wrap">
+    <span>Artemisa Personalizados, Asunción, Paraguay</span>
+    <span><a href="https://www.instagram.com/artemisa_accesorios_py/" target="_blank" rel="noopener">@artemisa_accesorios_py</a></span>
+    <span>Propuesta de diseño</span>
+  </div>
+</footer>
+
+<a class="flotante" href="#" data-producto="un regalo personalizado" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3.5 21l1.5-4.9A8.5 8.5 0 1 1 21 12z"/></svg></a>
+
+<script>
+  const WHATSAPP = '595987222100';
+  const abrirWhatsApp = msg => window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+
+  document.querySelectorAll('[data-producto]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    abrirWhatsApp(`Hola, Artemisa. Quiero consultar por ${a.dataset.producto}.`);
+  }));
+
+  // Personalizador
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.getElementById('pieza');
+  const form = document.getElementById('form-pieza');
+  const TINTA = {dorado:'#6E4F17', plateado:'#4F555E', rose:'#7E4536'};
+  const BORDE = {dorado:'#B48B44', plateado:'#9AA0A8', rose:'#B97B69'};
+  const PIEZAS = {
+    corazon:{
+      dibujo:m => `<path d="M120 18 L188 70" stroke="${BORDE[m]}" stroke-width="1.6" stroke-dasharray="2 5" stroke-linecap="round" fill="none"/><path d="M280 18 L212 70" stroke="${BORDE[m]}" stroke-width="1.6" stroke-dasharray="2 5" stroke-linecap="round" fill="none"/><circle cx="200" cy="74" r="11" fill="none" stroke="url(#g-${m})" stroke-width="5"/><path d="M200 340 C120 282 62 232 62 162 C62 112 100 82 144 82 C172 82 190 97 200 116 C210 97 228 82 256 82 C300 82 338 112 338 162 C338 232 280 282 200 340 Z" fill="url(#g-${m})" stroke="${BORDE[m]}" stroke-width="2"/><path d="M200 322 C132 270 82 226 82 164 C82 124 112 100 146 100 C170 100 188 114 200 134 C212 114 230 100 254 100 C288 100 318 124 318 164 C318 226 268 270 200 322 Z" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/>`,
+      l1:{x:200,y:200,max:200}, l2:{x:200,y:242,max:150}
+    },
+    medalla:{
+      dibujo:m => `<circle cx="200" cy="58" r="12" fill="none" stroke="url(#g-${m})" stroke-width="5"/><circle cx="200" cy="210" r="140" fill="url(#g-${m})" stroke="${BORDE[m]}" stroke-width="2"/><circle cx="200" cy="210" r="122" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/><circle cx="200" cy="210" r="116" fill="none" stroke="${BORDE[m]}" stroke-opacity=".5" stroke-width="1"/>`,
+      l1:{x:200,y:208,max:200}, l2:{x:200,y:252,max:160}
+    },
+    placa:{
+      dibujo:m => `<circle cx="92" cy="128" r="40" fill="none" stroke="url(#g-${m})" stroke-width="7"/><rect x="104" y="150" width="250" height="150" rx="18" fill="url(#g-${m})" stroke="${BORDE[m]}" stroke-width="2"/><rect x="116" y="162" width="226" height="126" rx="12" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><circle cx="132" cy="178" r="9" fill="#FBF8F3" stroke="${BORDE[m]}" stroke-width="2"/>`,
+      l1:{x:238,y:228,max:180}, l2:{x:238,y:268,max:150}
+    }
+  };
+  const LETRAS = {
+    script:{family:'Great Vibes, cursive', size:52, size2:20, upper:false, spacing:0},
+    clasica:{family:'Cormorant Garamond Variable, Georgia, serif', size:44, size2:20, upper:false, spacing:1, weight:600},
+    moderna:{family:'Jost Variable, sans-serif', size:30, size2:16, upper:true, spacing:5, weight:500}
+  };
+
+  function texto(contenido, x, y, fuente, tam, color, espaciado, peso, max){
+    const g = document.createElementNS(NS, 'g');
+    const crear = (dy, fill, op) => {
+      const t = document.createElementNS(NS, 'text');
+      t.setAttribute('x', x); t.setAttribute('y', y + dy);
+      t.setAttribute('text-anchor', 'middle');
+      t.setAttribute('font-family', fuente); t.setAttribute('font-size', tam);
+      if (peso) t.setAttribute('font-weight', peso);
+      t.setAttribute('letter-spacing', espaciado);
+      t.setAttribute('fill', fill); t.setAttribute('opacity', op);
+      t.textContent = contenido;
+      return t;
+    };
+    const luz = crear(1.3, '#ffffff', .55), tinta = crear(0, color, .85);
+    g.append(luz, tinta);
+    svg.appendChild(g);
+    const ancho = tinta.getComputedTextLength();
+    if (ancho > max) {
+      const nuevo = tam * max / ancho;
+      [luz, tinta].forEach(t => t.setAttribute('font-size', nuevo.toFixed(1)));
+    }
+  }
+
+  function dibujar(){
+    const d = new FormData(form);
+    const p = PIEZAS[d.get('pieza')], m = d.get('metal'), l = LETRAS[d.get('letra')];
+    let t1 = (d.get('t1') || '').trim() || 'Tu nombre';
+    let t2 = (d.get('t2') || '').trim();
+    if (l.upper) t1 = t1.toUpperCase();
+    svg.innerHTML = p.dibujo(m);
+    texto(t1, p.l1.x, p.l1.y, l.family, l.size, TINTA[m], l.spacing, l.weight, p.l1.max);
+    if (t2) texto(t2, p.l2.x, p.l2.y, 'Jost Variable, sans-serif', l.size2, TINTA[m], 4, 500, p.l2.max);
+  }
+  form.addEventListener('input', dibujar);
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(form);
+    const nombres = {corazon:'relicario corazón', medalla:'medalla', placa:'llavero placa'};
+    const letras = {script:'manuscrita', clasica:'clásica', moderna:'moderna'};
+    const metales = {dorado:'dorado', plateado:'plateado', rose:'rosé'};
+    let msg = `Hola, Artemisa. Quiero pedir un ${nombres[d.get('pieza')]} ${metales[d.get('metal')]}.\n` +
+      `Texto: ${(d.get('t1')||'').trim() || '(a definir)'}\n`;
+    if ((d.get('t2')||'').trim()) msg += `Fecha: ${d.get('t2').trim()}\n`;
+    msg += `Letra: ${letras[d.get('letra')]}`;
+    abrirWhatsApp(msg);
+  });
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(dibujar);
+  dibujar();
+</script>
+</body>
+</html>

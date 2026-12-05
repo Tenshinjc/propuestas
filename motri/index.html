@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Motri Py | Juegos gigantes y material didáctico</title>
+<meta name="description" content="Juegos gigantes de madera y material didáctico hechos en Lambaré. Personalizados con grabado láser, alquiler para eventos y envíos a todo Paraguay.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tenshinjc.github.io/propuestas/motri/">
+<meta property="og:image" content="https://tenshinjc.github.io/propuestas/motri/vista-previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:title" content="Motri Py | Juegos gigantes y material didáctico">
+<meta property="og:description" content="Juegos gigantes de madera y material didáctico hechos en Lambaré. Personalizados con grabado láser, alquiler para eventos y envíos a todo Paraguay.">
+<meta name="theme-color" content="#F6EBD7">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fredoka@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5/index.css">
+<style>
+  :root{
+    --madera:#F6EBD7; --madera-2:#ECD9B6; --veta:#C99A5B; --veta-2:#A87A3F;
+    --azul:#2160C4; --naranja:#F28A1E; --verde:#3BA55C; --rojo:#E5483A; --amarillo:#F5C02E;
+    --tinta:#1F2A3B; --tinta-2:#55606F; --blanco:#FFFCF6;
+    --display:'Fredoka Variable','Fredoka',system-ui,sans-serif;
+    --sans:'Nunito Variable','Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--madera);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  svg{display:block}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--azul);outline-offset:3px;border-radius:8px}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding-left:24px;padding-right:24px}
+  .seccion{padding-top:clamp(72px,9vw,116px);padding-bottom:clamp(72px,9vw,116px)}
+  h1,h2,h3{font-family:var(--display);margin:0;letter-spacing:-.01em}
+  h2{font-size:clamp(38px,5vw,60px);line-height:1.02;font-weight:600}
+  .intro{max-width:48ch;color:var(--tinta-2);font-size:18px;margin:14px 0 0}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:16px;border:0;font-family:var(--display);font-size:18px;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .12s,box-shadow .12s;box-shadow:0 4px 0 rgba(31,42,59,.25)}
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(31,42,59,.25)}
+  .btn svg{width:20px;height:20px}
+  .btn-azul{background:var(--azul);color:#fff}
+  .btn-naranja{background:var(--naranja);color:#fff}
+  .btn-blanco{background:var(--blanco);color:var(--tinta)}
+
+  .barra{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:20px;padding-bottom:20px}
+  .logo{font-family:var(--display);font-weight:700;font-size:34px;text-decoration:none;letter-spacing:-.02em;line-height:1}
+  .logo span:nth-child(1){color:var(--azul)} .logo span:nth-child(2){color:var(--rojo)} .logo span:nth-child(3){color:var(--amarillo)} .logo span:nth-child(4){color:var(--verde)} .logo span:nth-child(5){color:var(--naranja)} .logo span:nth-child(6){color:var(--azul)} .logo span:nth-child(7){color:var(--tinta);font-size:.6em;margin-left:2px}
+  .nav{display:flex;align-items:center;gap:26px;font-weight:700;font-size:15.5px}
+  .nav a:not(.btn){text-decoration:none;color:var(--tinta-2)}
+  .nav a:not(.btn):hover{color:var(--azul)}
+  .nav .btn{min-height:44px;padding:8px 18px;font-size:16px}
+
+  .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-top:30px;padding-bottom:80px}
+  .hero h1{font-size:clamp(52px,7.2vw,100px);line-height:.95;font-weight:700}
+  .hero h1 .l2{display:block;color:var(--azul)}
+  .hero p{max-width:42ch;font-size:19px;color:var(--tinta-2);margin:24px 0 32px}
+  .acciones{display:flex;flex-wrap:wrap;gap:12px}
+  .sellos{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .sello{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--blanco);font-weight:700;font-size:14.5px}
+  .sello i{width:10px;height:10px;border-radius:50%}
+
+  /* Torre interactiva */
+  .juego{display:flex;flex-direction:column;align-items:center;gap:14px}
+  .torre{position:relative;width:min(300px,70vw);display:flex;flex-direction:column-reverse;gap:2px;padding-bottom:14px}
+  .torre::after{content:"";position:absolute;left:-12%;right:-12%;bottom:0;height:14px;border-radius:50%;background:rgba(31,42,59,.14);filter:blur(4px)}
+  .fila{display:flex;gap:2px;height:30px;position:relative}
+  .bloque{flex:1;border:0;padding:0;border-radius:4px;cursor:pointer;background:linear-gradient(180deg,#F1D3A0,#DDB577 60%,#C99A5B);box-shadow:inset 0 -3px 0 rgba(120,80,30,.25),inset 0 2px 0 rgba(255,255,255,.35);position:relative;transition:transform .35s cubic-bezier(.5,0,.75,0),opacity .35s}
+  .bloque::before{content:"";position:absolute;inset:6px 8px;border-radius:2px;background:repeating-linear-gradient(90deg,transparent 0 9px,rgba(150,100,40,.18) 9px 10px)}
+  .fila.punta .bloque::before{background:radial-gradient(circle at 50% 50%,rgba(150,100,40,.25) 0 3px,transparent 4px),repeating-radial-gradient(circle at 50% 50%,transparent 0 5px,rgba(150,100,40,.14) 5px 6px)}
+  .bloque:hover{filter:brightness(1.05)}
+  .bloque.fuera{transform:translateX(160%) rotate(10deg);opacity:0;pointer-events:none}
+  .fila.punta .bloque.fuera{transform:translateY(-40px) scale(.7);opacity:0}
+  .marcador{font-family:var(--display);font-weight:600;font-size:18px;text-align:center;min-height:28px}
+  .marcador small{display:block;font-family:var(--sans);font-weight:600;font-size:14px;color:var(--tinta-2)}
+  .rearmar{border:0;background:none;color:var(--azul);font:inherit;font-weight:800;font-size:15px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+
+  /* Tienda */
+  .tienda{background:var(--blanco);border-radius:40px 40px 0 0}
+  .tienda-cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+  .pestanas{display:flex;flex-wrap:wrap;gap:8px}
+  .pestana{border:2px solid var(--madera-2);background:var(--blanco);border-radius:999px;padding:8px 16px;font:inherit;font-weight:800;font-size:15px;color:var(--tinta-2);cursor:pointer}
+  .pestana[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+  .productos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:40px}
+  .producto{display:flex;flex-direction:column;border-radius:24px;background:var(--madera);padding:14px 14px 18px}
+  .producto[hidden]{display:none}
+  .producto .ilus{aspect-ratio:1/1;border-radius:16px;display:grid;place-items:center;background:var(--blanco)}
+  .producto .ilus svg{width:72%;height:auto}
+  .producto h3{font-size:22px;font-weight:600;margin:14px 4px 4px;line-height:1.15}
+  .producto p{margin:0 4px;color:var(--tinta-2);font-size:15px;flex:1}
+  .producto .precio{margin:12px 4px 0;font-family:var(--display);font-weight:600;font-size:21px}
+  .producto .precio.consultar{font-size:16px;color:var(--tinta-2)}
+  .grabado{display:flex;align-items:center;gap:8px;margin:8px 4px 0;font-size:14px;font-weight:700;color:var(--tinta-2)}
+  .grabado input{width:18px;height:18px;accent-color:var(--azul)}
+  .agregar{margin-top:14px;width:100%;min-height:46px;font-size:16px}
+  .agregado{background:var(--verde)}
+
+  /* Carrito */
+  .carrito{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:30;width:min(640px,calc(100% - 24px));background:var(--tinta);color:#fff;border-radius:20px;padding:12px 12px 12px 20px;display:flex;align-items:center;gap:16px;box-shadow:0 20px 40px -16px rgba(31,42,59,.6);transition:transform .3s}
+  .carrito:not(.ver){visibility:hidden}
+  .carrito.ver{transform:translate(-50%,0)}
+  .carrito .resumen{flex:1;min-width:0}
+  .carrito b{display:block;font-family:var(--display);font-weight:600;font-size:18px}
+  .carrito span{font-size:14px;color:#C5CDD8;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .carrito .btn{min-height:46px;font-size:16px;box-shadow:none;flex:none}
+  .vaciar{background:none;border:0;color:#C5CDD8;font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;padding:0}
+
+  /* Más servicios */
+  .extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:44px}
+  .caja{border-radius:28px;padding:34px;color:#fff;display:flex;flex-direction:column;gap:12px}
+  .caja h3{font-size:32px;font-weight:600}
+  .caja p{margin:0;opacity:.92}
+  .caja ul{margin:4px 0 8px;padding-left:20px;display:grid;gap:4px}
+  .caja .btn{align-self:flex-start;margin-top:auto}
+  .caja.azul{background:var(--azul)}
+  .caja.naranja{background:var(--naranja)}
+
+  /* Taller */
+  .taller{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+  .taller p{color:var(--tinta-2);margin:0 0 14px;max-width:50ch}
+  .datos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+  .dato{background:var(--blanco);border-radius:18px;padding:16px}
+  .dato b{display:block;font-family:var(--display);font-size:24px;font-weight:600;color:var(--azul)}
+  .dato span{font-size:14px;color:var(--tinta-2)}
+
+  .faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,90px)}
+  details{background:var(--blanco);border-radius:18px;margin-bottom:10px;padding:0 22px}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;font-family:var(--display);font-size:21px;font-weight:600}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:28px;color:var(--naranja);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin:0 0 20px;color:var(--tinta-2)}
+
+  .pie-sitio{padding:30px 0 110px;font-size:14px;color:var(--tinta-2)}
+  .pie-sitio .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+
+  @media (max-width:980px){
+    .hero,.taller,.faq{grid-template-columns:1fr}
+    .productos{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .extra{grid-template-columns:1fr}
+  }
+  @media (max-width:720px){ .nav a:not(.btn){display:none} }
+  @media (max-width:560px){
+    .wrap{padding-left:20px;padding-right:20px}
+    .productos{gap:14px}
+    .producto h3{font-size:19px}
+    .producto p{font-size:14px}
+    .datos{grid-template-columns:1fr}
+    .acciones .btn{flex:1 1 100%}
+    .carrito{padding:10px 10px 10px 16px;gap:10px}
+    .carrito .btn{padding:10px 14px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bloque,.carrito{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="wrap barra">
+  <a class="logo" href="#" aria-label="Motri Py, inicio"><span>M</span><span>o</span><span>t</span><span>r</span><span>i</span><span></span><span>py</span></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#tienda">Tienda</a>
+    <a href="#colegios">Colegios y eventos</a>
+    <a href="#taller">Nuestro taller</a>
+    <a class="btn btn-azul" href="#tienda">Comprar</a>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Jugá en grande. <span class="l2">Aprendé jugando.</span></h1>
+      <p>Juegos gigantes de madera y material didáctico hechos en nuestra carpintería de Lambaré. Personalizados con grabado láser y con envíos a todo Paraguay.</p>
+      <div class="acciones">
+        <a class="btn btn-azul" href="#tienda">Ver la tienda</a>
+        <a class="btn btn-blanco" href="#colegios">Alquilar para un evento</a>
+      </div>
+      <div class="sellos">
+        <span class="sello"><i style="background:var(--verde)"></i>Hecho en Paraguay</span>
+        <span class="sello"><i style="background:var(--naranja)"></i>Envíos a todo el país</span>
+        <span class="sello"><i style="background:var(--azul)"></i>Grabado con tu logo</span>
+      </div>
+    </div>
+    <div class="juego">
+      <div class="torre" id="torre" aria-label="TenBlock de prueba: tocá un bloque para sacarlo"></div>
+      <p class="marcador" id="marcador" aria-live="polite">Tocá un bloque para sacarlo<small>Así se juega el TenBlock gigante</small></p>
+      <button class="rearmar" id="rearmar" type="button" hidden>Armar la torre de nuevo</button>
+    </div>
+  </section>
+
+  <section class="seccion tienda" id="tienda">
+    <div class="wrap">
+      <div class="tienda-cab">
+        <div>
+          <h2>Tienda.</h2>
+          <p class="intro">Agregá lo que te guste y mandanos el pedido por WhatsApp. Te confirmamos disponibilidad y envío.</p>
+        </div>
+        <div class="pestanas" role="group" aria-label="Filtrar productos">
+          <button class="pestana" type="button" data-f="todo" aria-pressed="true">Todo</button>
+          <button class="pestana" type="button" data-f="gigantes" aria-pressed="false">Juegos gigantes</button>
+          <button class="pestana" type="button" data-f="didacticos" aria-pressed="false">Didácticos</button>
+          <button class="pestana" type="button" data-f="eventos" aria-pressed="false">Para eventos</button>
+        </div>
+      </div>
+      <div class="productos" id="productos"></div>
+    </div>
+  </section>
+
+  <section class="seccion" id="colegios" style="background:var(--blanco);padding-top:0">
+    <div class="wrap">
+      <h2>Colegios, empresas y eventos.</h2>
+      <div class="extra">
+        <article class="caja azul">
+          <h3>Para colegios y empresas</h3>
+          <p>Juegos y materiales con el logo de tu institución o de tu marca, grabados en la caja y en cada pieza.</p>
+          <ul><li>Pedidos por cantidad</li><li>Presupuesto formal y factura</li><li>Regalos corporativos y de fin de año</li></ul>
+          <a class="btn btn-blanco" href="#" data-wa="Hola, Motri. Quiero un presupuesto para un colegio o empresa.">Pedir presupuesto</a>
+        </article>
+        <article class="caja naranja">
+          <h3>Alquiler para eventos</h3>
+          <p>Llevamos los juegos gigantes a tu cumpleaños, bar, kermés o evento de empresa.</p>
+          <ul><li>TenBlock, damas y tangram gigantes</li><li>Para chicos y grandes</li><li>Consultá fechas disponibles</li></ul>
+          <a class="btn btn-blanco" href="#" data-wa="Hola, Motri. Quiero alquilar juegos gigantes para un evento.">Consultar fechas</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="taller">
+    <div class="wrap taller">
+      <svg viewBox="0 0 480 360" aria-hidden="true">
+        <rect x="20" y="300" width="440" height="22" rx="6" fill="#C99A5B"/>
+        <rect x="40" y="322" width="16" height="30" fill="#A87A3F"/><rect x="424" y="322" width="16" height="30" fill="#A87A3F"/>
+        <g transform="translate(60 160)">
+          <rect width="140" height="140" rx="6" fill="#FFFCF6" stroke="#1F2A3B" stroke-width="3"/>
+          <path d="M0 0 L70 70 L0 140 Z" fill="#E5483A"/><path d="M0 0 L140 0 L70 70 Z" fill="#2160C4"/><path d="M140 0 L140 70 L105 105 L105 35 Z" fill="#F5C02E"/><path d="M105 35 L105 105 L70 70 Z" fill="#3BA55C"/><path d="M70 70 L105 105 L70 140 L35 105 Z" fill="#F28A1E"/><path d="M0 140 L70 140 L35 105 Z" fill="#8E5BC7"/><path d="M70 140 L140 140 L140 70 Z" fill="#2BA8B5"/>
+        </g>
+        <g transform="translate(250 60)">
+          <g fill="#DDB577" stroke="#A87A3F" stroke-width="2">
+            <rect x="0" y="210" width="44" height="28" rx="3"/><rect x="48" y="210" width="44" height="28" rx="3"/><rect x="96" y="210" width="44" height="28" rx="3"/>
+            <rect x="0" y="178" width="140" height="28" rx="3"/>
+            <rect x="0" y="146" width="44" height="28" rx="3"/><rect x="96" y="146" width="44" height="28" rx="3"/>
+            <rect x="0" y="114" width="140" height="28" rx="3"/>
+            <rect x="0" y="82" width="44" height="28" rx="3"/><rect x="48" y="82" width="44" height="28" rx="3"/><rect x="96" y="82" width="44" height="28" rx="3"/>
+            <rect x="0" y="50" width="140" height="28" rx="3"/>
+          </g>
+          <rect x="150" y="146" width="56" height="28" rx="3" fill="#F1D3A0" stroke="#A87A3F" stroke-width="2" transform="rotate(8 178 160)"/>
+        </g>
+      </svg>
+      <div>
+        <h2>Nuestro taller.</h2>
+        <p style="margin-top:18px">Motri nació en 2020 con materiales didácticos y rompecabezas. Con el tiempo empezamos a diseñar nuestros propios juegos, y hoy los fabricamos en una carpintería propia en Lambaré.</p>
+        <p>Cada pieza se corta, se lija y se termina a mano, y la podemos grabar con láser con nombres, logos o diseños.</p>
+        <div class="datos">
+          <div class="dato"><b>2020</b><span>Empezamos con material didáctico</span></div>
+          <div class="dato"><b>Lambaré</b><span>Carpintería propia</span></div>
+          <div class="dato"><b>Todo Py</b><span>Envíos a todo el país</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" style="padding-top:0">
+    <div class="wrap faq">
+      <div>
+        <h2>Preguntas frecuentes.</h2>
+        <p class="intro">¿Otra duda? Escribinos al 0994 152 020.</p>
+      </div>
+      <div>
+        <details><summary>¿Hacen envíos al interior?</summary><p>Sí, enviamos a todo Paraguay. Te pasamos el costo del envío según tu ciudad al confirmar el pedido.</p></details>
+        <details><summary>¿Cómo funciona el grabado?</summary><p>Nos mandás el nombre, el logo o el diseño, y lo grabamos con láser en la caja y en las piezas. En el TenBlock el grabado cuesta Gs. 100.000 adicionales.</p></details>
+        <details><summary>¿Qué tamaño tiene el TenBlock gigante?</summary><p>Tiene 54 piezas de 15 por 5 centímetros y viene en caja.</p></details>
+        <details><summary>¿Cómo alquilo los juegos para un evento?</summary><p>Escribinos con la fecha, el lugar y la cantidad de invitados, y te pasamos disponibilidad y precio.</p></details>
+        <details><summary>¿Puedo comprar para un colegio o una empresa?</summary><p>Sí. Armamos un presupuesto formal según la cantidad, con o sin grabado del logo.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie-sitio">
+  <div class="wrap">
+    <span>Motri Py, juegos y material didáctico hechos en Lambaré</span>
+    <span><a href="https://www.instagram.com/motripy/" target="_blank" rel="noopener">@motripy</a></span>
+    <span>Propuesta de diseño</span>
+  </div>
+</footer>
+
+<div class="carrito" id="carrito" aria-live="polite">
+  <div class="resumen"><b id="c-total">Tu pedido</b><span id="c-items"></span><button class="vaciar" id="vaciar" type="button">Vaciar</button></div>
+  <button class="btn btn-naranja" id="enviar" type="button">Pedir por WhatsApp</button>
+</div>
+
+<script>
+  const WHATSAPP = '595994152020';
+  const abrir = msg => window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+  const gs = n => 'Gs. ' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  document.querySelectorAll('[data-wa]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); abrir(a.dataset.wa); }));
+
+  // Torre
+  const torre = document.getElementById('torre'), marcador = document.getElementById('marcador'), rearmar = document.getElementById('rearmar');
+  let sacados = 0;
+  function armar(){
+    torre.innerHTML = ''; sacados = 0;
+    for (let i = 0; i < 12; i++) {
+      const fila = document.createElement('div');
+      fila.className = 'fila' + (i % 2 ? ' punta' : '');
+      fila.style.transform = `translateX(${(Math.sin(i * 1.7) * 3).toFixed(1)}px)`;
+      const n = i % 2 ? 3 : 1;
+      for (let j = 0; j < n; j++) {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'bloque';
+        b.setAttribute('aria-label', 'Sacar un bloque');
+        b.addEventListener('click', () => {
+          b.classList.add('fuera'); sacados++;
+          const frases = ['¡Bien! Seguí así.', 'Con cuidado…', 'La torre tiembla.', '¡Qué pulso!'];
+          marcador.innerHTML = `Sacaste ${sacados} ${sacados === 1 ? 'bloque' : 'bloques'}<small>${frases[sacados % frases.length]}</small>`;
+          rearmar.hidden = false;
+        });
+        fila.appendChild(b);
+      }
+      torre.appendChild(fila);
+    }
+    marcador.innerHTML = 'Tocá un bloque para sacarlo<small>Así se juega el TenBlock gigante</small>';
+    rearmar.hidden = true;
+  }
+  rearmar.addEventListener('click', armar);
+  armar();
+
+  // Productos
+  const ILUS = {
+    torre:`<g fill="#DDB577" stroke="#A87A3F" stroke-width="2"><rect x="30" y="110" width="20" height="14" rx="2"/><rect x="52" y="110" width="20" height="14" rx="2"/><rect x="74" y="110" width="20" height="14" rx="2"/><rect x="30" y="94" width="64" height="14" rx="2"/><rect x="30" y="78" width="20" height="14" rx="2"/><rect x="74" y="78" width="20" height="14" rx="2"/><rect x="30" y="62" width="64" height="14" rx="2"/><rect x="30" y="46" width="20" height="14" rx="2"/><rect x="52" y="46" width="20" height="14" rx="2"/><rect x="74" y="46" width="20" height="14" rx="2"/><rect x="30" y="30" width="64" height="14" rx="2"/></g><rect x="98" y="78" width="26" height="14" rx="2" fill="#F1D3A0" stroke="#A87A3F" stroke-width="2" transform="rotate(10 111 85)"/>`,
+    tangram:`<g transform="translate(22 22)"><rect width="96" height="96" rx="4" fill="#fff" stroke="#1F2A3B" stroke-width="2.5"/><path d="M0 0 L48 48 L0 96Z" fill="#E5483A"/><path d="M0 0 L96 0 L48 48Z" fill="#2160C4"/><path d="M96 0 L96 48 L72 72 L72 24Z" fill="#F5C02E"/><path d="M72 24 L72 72 L48 48Z" fill="#3BA55C"/><path d="M48 48 L72 72 L48 96 L24 72Z" fill="#F28A1E"/><path d="M0 96 L48 96 L24 72Z" fill="#8E5BC7"/><path d="M48 96 L96 96 L96 48Z" fill="#2BA8B5"/></g>`,
+    damas:`<g transform="translate(22 22)"><rect width="96" height="96" fill="#F1D3A0" stroke="#A87A3F" stroke-width="2"/>${Array.from({length:16},(_,k)=>{const x=k%4,y=Math.floor(k/4);return (x+y)%2?`<rect x="${x*24}" y="${y*24}" width="24" height="24" fill="#8A5A2B"/>`:''}).join('')}<circle cx="36" cy="12" r="8" fill="#E5483A" stroke="#fff" stroke-width="2"/><circle cx="84" cy="12" r="8" fill="#E5483A" stroke="#fff" stroke-width="2"/><circle cx="12" cy="84" r="8" fill="#1F2A3B" stroke="#fff" stroke-width="2"/><circle cx="60" cy="84" r="8" fill="#1F2A3B" stroke="#fff" stroke-width="2"/></g>`,
+    escribir:`<rect x="18" y="26" width="58" height="76" rx="6" fill="#fff" stroke="#1F2A3B" stroke-width="2.5"/><circle cx="47" cy="52" r="14" fill="#F5C02E"/><path d="M30 80h34M30 90h22" stroke="#2160C4" stroke-width="3" stroke-linecap="round"/><rect x="66" y="40" width="56" height="70" rx="6" fill="#2160C4" transform="rotate(8 94 75)"/><text x="94" y="86" text-anchor="middle" font-family="Fredoka Variable, sans-serif" font-weight="700" font-size="34" fill="#fff" transform="rotate(8 94 75)">A</text>`,
+    leer:`<path d="M20 34 Q45 24 70 34 V112 Q45 102 20 112Z" fill="#fff" stroke="#1F2A3B" stroke-width="2.5"/><path d="M70 34 Q95 24 120 34 V112 Q95 102 70 112Z" fill="#fff" stroke="#1F2A3B" stroke-width="2.5"/><path d="M30 52h30M30 64h26M30 76h30M80 52h30M80 64h22M80 76h30" stroke="#3BA55C" stroke-width="3" stroke-linecap="round"/><circle cx="96" cy="94" r="8" fill="#E5483A"/>`,
+    dino:`<path d="M24 98 Q24 64 56 60 L74 60 Q84 34 104 34 Q118 34 118 48 Q118 58 106 58 L98 58 Q104 74 100 98Z" fill="#3BA55C" stroke="#1F2A3B" stroke-width="2.5" stroke-linejoin="round"/><circle cx="108" cy="44" r="3" fill="#1F2A3B"/><g fill="#FFFCF6"><circle cx="46" cy="80" r="4"/><circle cx="62" cy="76" r="4"/><circle cx="78" cy="80" r="4"/><circle cx="92" cy="70" r="4"/></g><path d="M46 80 Q54 96 62 76 Q70 96 78 80 Q86 60 92 70 Q104 92 120 112" fill="none" stroke="#E5483A" stroke-width="3" stroke-linecap="round"/>`,
+    fichas:`<rect x="26" y="40" width="60" height="70" rx="8" fill="#F28A1E" transform="rotate(-10 56 75)"/><rect x="44" y="34" width="60" height="70" rx="8" fill="#2160C4" transform="rotate(4 74 69)"/><rect x="58" y="30" width="60" height="70" rx="8" fill="#fff" stroke="#1F2A3B" stroke-width="2.5" transform="rotate(12 88 65)"/><text x="88" y="78" text-anchor="middle" font-family="Fredoka Variable, sans-serif" font-weight="700" font-size="28" fill="#E5483A" transform="rotate(12 88 65)">3+2</text>`,
+    evento:`<g fill="#DDB577" stroke="#A87A3F" stroke-width="2"><rect x="24" y="96" width="44" height="14" rx="2"/><rect x="24" y="80" width="44" height="14" rx="2"/><rect x="24" y="64" width="44" height="14" rx="2"/></g><ellipse cx="96" cy="44" rx="16" ry="20" fill="#E5483A"/><ellipse cx="114" cy="56" rx="13" ry="17" fill="#F5C02E"/><path d="M96 64 Q92 88 100 110 M114 73 Q118 92 108 110" fill="none" stroke="#1F2A3B" stroke-width="1.5"/><path d="M80 112 h40" stroke="#1F2A3B" stroke-width="2.5" stroke-linecap="round"/>`
+  };
+  const PRODUCTOS = [
+    {id:'tenblock', cat:'gigantes', nombre:'TenBlock gigante', desc:'54 piezas de madera de 15 × 5 cm, en caja. El clásico de la torre, en tamaño grande.', precio:250000, grabado:100000, ilus:'torre', fondo:'#FFF4E0'},
+    {id:'tangram', cat:'gigantes', nombre:'Tangram gigante', desc:'Tablero de 45 × 45 cm con piezas de colores para armar figuras.', precio:250000, desde:true, grabado:100000, ilus:'tangram', fondo:'#EAF1FB'},
+    {id:'damas', cat:'gigantes', nombre:'Damas gigantes', desc:'Tablero de 45 × 45 cm para jugar en el piso o en la mesa.', precio:null, ilus:'damas', fondo:'#FFF4E0'},
+    {id:'escribir', cat:'didacticos', nombre:'Aprendo a escribir', desc:'Fichas e imágenes para construir y escribir las primeras palabras.', precio:95000, ilus:'escribir', fondo:'#FFF8DD'},
+    {id:'leer', cat:'didacticos', nombre:'Leer, aprendo', desc:'Material para acompañar los primeros pasos en la lectura.', precio:null, ilus:'leer', fondo:'#EAF6EE'},
+    {id:'dino', cat:'didacticos', nombre:'Dino enhebrados', desc:'Juego de enhebrar para practicar la motricidad fina.', precio:null, ilus:'dino', fondo:'#EAF6EE'},
+    {id:'fichas', cat:'didacticos', nombre:'Fichas didácticas', desc:'Fichas para practicar números, letras y más, jugando.', precio:null, ilus:'fichas', fondo:'#FDEEE2'},
+    {id:'alquiler', cat:'eventos', nombre:'Alquiler de juegos gigantes', desc:'Para cumpleaños, bares, kermeses y eventos de empresa.', precio:null, ilus:'evento', fondo:'#FDEEE2'}
+  ];
+  const cont = document.getElementById('productos');
+  const pedido = new Map();
+  PRODUCTOS.forEach(p => {
+    const a = document.createElement('article');
+    a.className = 'producto'; a.dataset.cat = p.cat;
+    a.innerHTML = `
+      <div class="ilus" style="background:${p.fondo}"><svg viewBox="0 0 140 140" aria-hidden="true">${ILUS[p.ilus]}</svg></div>
+      <h3>${p.nombre}</h3>
+      <p>${p.desc}</p>
+      ${p.precio ? `<div class="precio">${p.desde ? 'Desde ' : ''}${gs(p.precio)}</div>` : `<div class="precio consultar">Precio a consultar</div>`}
+      ${p.grabado ? `<label class="grabado"><input type="checkbox" data-grabado="${p.id}"> Grabado láser +${gs(p.grabado)}</label>` : ''}
+      <button class="btn btn-azul agregar" type="button" data-id="${p.id}">Agregar al pedido</button>`;
+    cont.appendChild(a);
+  });
+
+  const carrito = document.getElementById('carrito');
+  function actualizar(){
+    let total = 0, consultar = false, n = 0;
+    const nombres = [];
+    pedido.forEach((v, id) => {
+      const p = PRODUCTOS.find(x => x.id === id);
+      n += v.cant;
+      nombres.push(`${v.cant} × ${p.nombre}${v.grabado ? ' con grabado' : ''}`);
+      if (p.precio) total += v.cant * (p.precio + (v.grabado ? p.grabado : 0)); else consultar = true;
+    });
+    carrito.classList.toggle('ver', n > 0);
+    document.getElementById('c-total').textContent = n ? `${n} ${n === 1 ? 'producto' : 'productos'}${total ? ': ' + gs(total) : ''}${consultar ? (total ? ' + a consultar' : ': a consultar') : ''}` : 'Tu pedido';
+    document.getElementById('c-items').textContent = nombres.join(', ');
+    document.querySelectorAll('.agregar').forEach(b => {
+      const v = pedido.get(b.dataset.id);
+      b.textContent = v ? `En el pedido (${v.cant}). Sumar otro` : 'Agregar al pedido';
+      b.classList.toggle('agregado', !!v);
+    });
+  }
+  cont.addEventListener('click', e => {
+    const b = e.target.closest('.agregar'); if (!b) return;
+    const id = b.dataset.id;
+    const g = cont.querySelector(`[data-grabado="${id}"]`);
+    const v = pedido.get(id) || {cant:0, grabado:false};
+    v.cant++; v.grabado = g ? g.checked : false;
+    pedido.set(id, v); actualizar();
+  });
+  cont.addEventListener('change', e => {
+    const id = e.target.dataset.grabado;
+    if (id && pedido.has(id)) { pedido.get(id).grabado = e.target.checked; actualizar(); }
+  });
+  document.getElementById('vaciar').addEventListener('click', () => { pedido.clear(); actualizar(); });
+  document.getElementById('enviar').addEventListener('click', () => {
+    let lineas = [], total = 0, consultar = false;
+    pedido.forEach((v, id) => {
+      const p = PRODUCTOS.find(x => x.id === id);
+      const sub = p.precio ? v.cant * (p.precio + (v.grabado ? p.grabado : 0)) : null;
+      if (sub) total += sub; else consultar = true;
+      lineas.push(`• ${v.cant} × ${p.nombre}${v.grabado ? ' (con grabado láser)' : ''}: ${sub ? gs(sub) : 'a consultar'}`);
+    });
+    abrir(`Hola, Motri. Quiero hacer este pedido:\n\n${lineas.join('\n')}\n\nTotal: ${total ? gs(total) : ''}${consultar ? (total ? ' + productos a consultar' : 'a consultar') : ''}\n\n¿Me confirman disponibilidad y envío?`);
+  });
+
+  document.querySelectorAll('.pestana').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.pestana').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const f = b.dataset.f;
+    cont.querySelectorAll('.producto').forEach(p => p.hidden = !(f === 'todo' || p.dataset.cat === f));
+  }));
+</script>
+</body>
+</html>

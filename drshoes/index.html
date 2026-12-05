@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="es-PY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Shoes | Limpieza, reparación y cuidado de calzados en Paraguay</title>
+<meta name="description" content="Dr. Shoes: limpieza profunda, reparación y compostura, pintura, cambio de suela y de cierres, e hidratación de cuero. Búsqueda y entrega a domicilio. Casa central en Lambaré.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tenshinjc.github.io/propuestas/drshoes/">
+<meta property="og:image" content="https://tenshinjc.github.io/propuestas/drshoes/vista-previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:title" content="Dr. Shoes | Revive tus calzados">
+<meta property="og:description" content="Limpieza profunda, reparación, pintura y cambio de suela. Hacé tu consulta por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23fff' stroke='%231C1D22' stroke-width='2'/%3E%3Cpath d='M5 19h7l2-5 3 9 2-6h8' fill='none' stroke='%23D6342C' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/standard.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/caveat@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/caveat@5/700.css">
+<style>
+:root{
+  --blanco:#FFFFFF;
+  --papel:#FFFBFA;
+  --tinta:#1C1D22;
+  --tinta-2:#575960;
+  --rojo:#D6342C;
+  --rojo-2:#B3261F;
+  --verde:#2D6A5F;
+  --verde-claro:#E3EEEA;
+  --azul:#283A92;
+  --linea:#E8E1DF;
+  --g1:rgba(214,52,44,.065);
+  --g2:rgba(214,52,44,.15);
+  --sans:'Bricolage Grotesque Variable',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mano:'Caveat','Segoe Print','Comic Sans MS',cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--blanco);color:var(--tinta);font-family:var(--sans);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px}
+.grilla{background-color:var(--papel);background-image:linear-gradient(var(--g2) 1px,transparent 1px),linear-gradient(90deg,var(--g2) 1px,transparent 1px),linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px);background-size:40px 40px,40px 40px,8px 8px,8px 8px;background-position:-1px -1px}
+.mano{font-family:var(--mano)}
+.display{font-stretch:76%;font-weight:770;letter-spacing:-.012em;line-height:.92;margin:0}
+h2.titulo{font-stretch:80%;font-weight:740;font-size:clamp(38px,4.6vw,62px);line-height:.96;letter-spacing:-.01em;margin:0 0 18px}
+.bajada{font-size:clamp(18px,1.5vw,20px);color:var(--tinta-2);max-width:34em;margin:0}
+section{padding-top:clamp(76px,9vw,128px);padding-bottom:clamp(76px,9vw,128px)}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:2px solid var(--tinta);font:inherit;font-weight:650;font-size:17px;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,transform .2s}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-rojo{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.btn-rojo:hover{background:var(--rojo-2);border-color:var(--rojo-2)}
+.btn-linea{background:transparent;color:var(--tinta)}
+.btn-linea:hover{background:var(--tinta);color:#fff}
+.btn:active{transform:translateY(1px)}
+
+/* Encabezado */
+.cabecera{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--linea)}
+.cabecera .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.marca svg{width:52px;height:52px}
+.marca span{display:flex;flex-direction:column;line-height:1}
+.marca b{font-family:var(--mano);font-size:30px;font-weight:700}
+.marca small{font-size:13px;color:var(--tinta-2);margin-top:2px}
+.nav{display:flex;gap:26px}
+.nav a{text-decoration:none;font-size:16px;font-weight:520;color:var(--tinta-2)}
+.nav a:hover{color:var(--tinta)}
+.cabecera .btn{min-height:46px;padding:0 20px;font-size:16px;white-space:nowrap}
+
+/* Hero */
+.hero{padding-top:0;padding-bottom:0;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:40px;align-items:center;padding-top:clamp(48px,6vw,84px)}
+.hero h1{font-size:clamp(58px,7.4vw,112px)}
+.hero h1 .linea2{display:block;color:var(--rojo)}
+.hero .bajada{margin-top:26px;color:var(--tinta)}
+.acciones{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-nota{margin:28px 0 0;font-size:16px;color:var(--tinta-2);display:flex;gap:10px;align-items:flex-start;max-width:30em}
+.hero-nota svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--rojo)}
+
+.comparador-zona{position:relative}
+.comparador{position:relative;aspect-ratio:616/232;width:100%;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.comparador .capa{position:absolute;inset:0}
+.comparador .capa svg{width:100%;height:100%}
+.comparador .antes{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.comparador .divisor{position:absolute;top:-4%;bottom:2%;left:var(--x,50%);width:2px;margin-left:-1px;background:var(--tinta);pointer-events:none}
+.comparador .perilla{position:absolute;top:44%;left:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:var(--blanco);border:2px solid var(--tinta);display:grid;place-items:center;box-shadow:0 6px 18px rgba(28,29,34,.18)}
+.comparador .perilla svg{width:26px;height:26px}
+.comparador input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.comparador input:focus-visible ~ .divisor .perilla{outline:3px solid var(--azul);outline-offset:3px}
+.etiqueta-ab{position:absolute;top:-6px;font-family:var(--mano);font-size:30px;font-weight:700;line-height:1}
+.etiqueta-ab.a{left:2%;color:#7A5C3E}
+.etiqueta-ab.d{right:2%;color:var(--verde)}
+.pista{display:flex;align-items:flex-end;justify-content:center;gap:6px;margin-top:6px;font-family:var(--mano);font-size:24px;color:var(--tinta-2)}
+.pista svg{width:44px;height:34px;color:var(--tinta-2)}
+.trazo{width:100%;height:140px;margin-top:10px;color:var(--tinta)}
+.trazo path{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+
+/* Servicios */
+.servicios-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.servicios-intro{position:sticky;top:120px}
+.servicios-intro .btn{margin-top:30px}
+.lista-servicios{list-style:none;margin:0;padding:0;border-top:2px solid var(--tinta)}
+.lista-servicios li{display:grid;grid-template-columns:64px 1fr;gap:22px;padding:28px 0;border-bottom:1px solid var(--linea)}
+.icono-serv{width:64px;height:64px;border-radius:50%;border:2px solid var(--tinta);display:grid;place-items:center;color:var(--tinta)}
+.icono-serv svg{width:32px;height:32px}
+.lista-servicios li:nth-child(odd) .icono-serv{color:var(--rojo)}
+.lista-servicios h3{margin:4px 0 6px;font-size:26px;font-stretch:86%;font-weight:700;line-height:1.1}
+.lista-servicios p{margin:0;color:var(--tinta-2);max-width:32em}
+
+/* Consulta */
+.consulta{background:var(--verde-claro)}
+.consulta-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:start}
+.pasos{margin-top:40px;display:grid;gap:34px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-weight:700;font-size:21px;font-stretch:90%;margin-bottom:14px;padding:0;display:flex;gap:12px;align-items:baseline}
+legend .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--tinta);color:#fff;font-size:15px;font-stretch:100%;flex:none;transform:translateY(-2px)}
+.opciones{display:flex;flex-wrap:wrap;gap:10px}
+.opcion{position:relative}
+.opcion input{position:absolute;opacity:0;width:1px;height:1px}
+.opcion label{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 18px;border-radius:999px;border:1.5px solid rgba(28,29,34,.28);background:var(--blanco);font-size:16.5px;font-weight:520;cursor:pointer;transition:border-color .15s,background-color .15s,color .15s}
+.opcion label svg{width:30px;height:30px;flex:none}
+.opcion label:hover{border-color:var(--tinta)}
+.opcion input:checked + label{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.opcion input:focus-visible + label{outline:3px solid var(--azul);outline-offset:2px}
+.opciones.sintomas label{padding-left:14px}
+.opciones.sintomas label::before{content:"";width:18px;height:18px;border-radius:5px;border:1.5px solid currentColor;flex:none;opacity:.6}
+.opciones.sintomas input:checked + label::before{opacity:1;background:var(--rojo);border-color:var(--rojo);box-shadow:inset 0 0 0 3px var(--tinta)}
+.vacio{margin:0;color:var(--tinta-2);font-size:16px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.campo label{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+.campo input{width:100%;min-height:50px;padding:0 16px;border-radius:12px;border:1.5px solid rgba(28,29,34,.28);background:var(--blanco);font:inherit;font-size:17px;color:var(--tinta)}
+.campo input:focus{outline:none;border-color:var(--tinta)}
+.campo input:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+
+.receta-col{position:sticky;top:104px}
+.receta{background:var(--blanco);border-radius:4px;box-shadow:0 1px 0 rgba(28,29,34,.06),0 24px 48px -18px rgba(28,29,34,.28);position:relative;overflow:hidden}
+.receta::before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:var(--rojo)}
+.receta-cab{display:flex;gap:14px;align-items:center;padding:30px 28px 18px;border-bottom:1.5px solid var(--tinta)}
+.receta-cab svg{width:58px;height:58px;flex:none}
+.receta-cab div{line-height:1.2}
+.receta-cab b{display:block;font-size:20px;font-stretch:88%}
+.receta-cab small{display:block;font-size:14px;color:var(--tinta-2)}
+.receta-cab .fecha{margin-left:auto;text-align:right;font-family:var(--mano);font-size:22px;color:var(--azul)}
+.receta-cuerpo{padding:18px 28px 8px;background-image:repeating-linear-gradient(transparent 0 39px,#EEE7E5 39px 40px);background-position:0 12px}
+.rx{font-size:46px;font-weight:800;font-stretch:80%;line-height:1;color:var(--tinta);margin:4px 0 6px;font-style:italic}
+.dato{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:baseline;min-height:40px}
+.dato dt{font-size:14px;font-weight:600;color:var(--tinta-2)}
+.dato dd{margin:0;font-family:var(--mano);font-size:25px;line-height:40px;color:var(--azul)}
+.dato dd.pendiente{color:#A9A6B4}
+.dato dd ul{list-style:none;margin:0;padding:0}
+.indicacion li::before{content:"✓ ";color:var(--verde);font-weight:700}
+.receta-pie{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:6px 28px 26px}
+.receta-pie p{margin:0;font-size:14px;color:var(--tinta-2);max-width:20em}
+.firma{text-align:center;flex:none}
+.firma svg{width:130px;height:46px;color:var(--azul)}
+.firma span{display:block;border-top:1px solid var(--tinta);font-size:13px;color:var(--tinta-2);padding-top:4px}
+.enviar{margin-top:22px;width:100%}
+.enviar[aria-disabled="true"]{opacity:.45;cursor:not-allowed}
+.aviso-fotos{margin:12px 2px 0;font-size:15.5px;color:var(--tinta-2);text-align:center}
+
+/* Proceso */
+.proceso h2{max-width:14em}
+.linea-tiempo{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:20px;position:relative}
+.linea-tiempo::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:var(--tinta)}
+.linea-tiempo li{position:relative;padding-top:52px}
+.linea-tiempo li::before{content:"";position:absolute;top:6px;left:0;width:20px;height:20px;border-radius:50%;background:var(--blanco);border:2px solid var(--tinta)}
+.linea-tiempo li:last-child::before{background:var(--verde);border-color:var(--verde);width:32px;height:32px;top:0}
+.linea-tiempo li:last-child::after{content:"";position:absolute;top:8px;left:11px;width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.linea-tiempo h3{margin:0 0 6px;font-size:24px;font-stretch:84%;font-weight:720}
+.linea-tiempo li:last-child h3{color:var(--verde)}
+.linea-tiempo p{margin:0;color:var(--tinta-2);font-size:16.5px}
+
+/* Ingreso */
+.ingreso-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border-top:2px solid var(--tinta);border-bottom:1px solid var(--linea);background:rgba(255,255,255,.75)}
+.via{padding:34px 30px 36px}
+.via + .via{border-left:1px solid var(--linea)}
+.via svg{width:52px;height:52px;color:var(--rojo)}
+.via h3{margin:18px 0 10px;font-size:27px;font-stretch:84%;font-weight:720;line-height:1.05}
+.via p{margin:0 0 10px;color:var(--tinta-2)}
+.via .dir{font-weight:600;color:var(--tinta)}
+.via a.enlace{font-weight:650;text-decoration-thickness:2px;text-underline-offset:4px;color:var(--rojo-2)}
+.via .sin-costo{display:inline-block;margin-top:4px;font-family:var(--mano);font-size:26px;color:var(--verde);transform:rotate(-2deg)}
+
+/* Casos */
+.casos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:56px;align-items:start}
+.hoja{position:relative;background:var(--blanco);border:1px solid var(--linea);border-radius:6px;padding:46px 28px 28px;box-shadow:0 18px 30px -22px rgba(28,29,34,.35)}
+.hoja:nth-child(1){transform:rotate(-1.1deg)}
+.hoja:nth-child(2){transform:rotate(.7deg);margin-top:26px}
+.hoja:nth-child(3){transform:rotate(-.4deg)}
+.clip{position:absolute;top:-16px;left:50%;width:92px;height:34px;margin-left:-46px;border-radius:8px 8px 4px 4px;background:var(--tinta)}
+.clip::after{content:"";position:absolute;left:28px;right:28px;top:8px;height:8px;border-radius:4px;background:var(--blanco)}
+.hoja h3{margin:0 0 16px;font-size:26px;font-stretch:84%;font-weight:720;line-height:1.05}
+.hoja dl{margin:0}
+.hoja dt{font-size:13.5px;font-weight:650;color:var(--rojo-2);margin-top:12px}
+.hoja dd{margin:2px 0 0;color:var(--tinta-2);font-size:16.5px}
+.hoja .nota{margin:20px 0 0;padding-top:14px;border-top:1px dashed #D8D0CE;font-family:var(--mano);font-size:25px;line-height:1.15;color:var(--azul)}
+
+/* Cuidados */
+.cuidados{background:var(--tinta);color:#F3F1F0}
+.cuidados .bajada{color:#BDBBC2}
+.cuidados-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.columnas-cuidado{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.columnas-cuidado h3{margin:0 0 14px;font-size:30px;font-family:var(--mano);font-weight:700;line-height:1}
+.columnas-cuidado .evita h3{color:#FF8A80}
+.columnas-cuidado .hace h3{color:#9ED6C6}
+.columnas-cuidado ul{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.22)}
+.columnas-cuidado li{display:grid;grid-template-columns:26px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:17px}
+.columnas-cuidado li svg{width:22px;height:22px;margin-top:3px}
+.evita li svg{color:#FF8A80}
+.hace li svg{color:#9ED6C6}
+
+/* Preguntas */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.faq details{border-bottom:1px solid var(--linea)}
+.faq details:first-child{border-top:2px solid var(--tinta)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-size:20px;font-weight:650;font-stretch:92%}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mas{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--tinta);flex:none;position:relative;transition:transform .2s,background-color .2s}
+.faq summary .mas::before,.faq summary .mas::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:currentColor}
+.faq summary .mas::after{transform:rotate(90deg)}
+.faq details[open] summary .mas{transform:rotate(45deg);background:var(--tinta);color:#fff}
+.faq details p{margin:0 0 24px;color:var(--tinta-2);max-width:36em}
+
+/* Cierre */
+.cierre{text-align:center;padding-bottom:clamp(64px,7vw,96px)}
+.cierre h2{font-size:clamp(46px,6.2vw,88px);max-width:12em;margin:0 auto 22px}
+.cierre .bajada{margin:0 auto}
+.cierre .acciones{justify-content:center}
+.cierre .trazo{height:110px;margin-top:56px}
+
+/* Pie */
+.pie{border-top:1px solid var(--linea);padding:44px 0 56px;font-size:16px;color:var(--tinta-2)}
+.pie .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+.pie b{color:var(--tinta)}
+.pie p{margin:6px 0}
+.pie a{text-underline-offset:3px}
+.pie .propuesta{grid-column:1/-1;margin-top:18px;padding-top:18px;border-top:1px dashed var(--linea);font-size:14px}
+
+.flotante{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--tinta);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(28,29,34,.3);transition:transform .2s}
+.flotante:hover{transform:scale(1.06)}
+.flotante svg{width:30px;height:30px}
+
+@media (max-width:1060px){
+  .nav{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .comparador-zona{max-width:640px;margin:0 auto;width:100%}
+  .servicios-grid,.consulta-grid,.cuidados-grid,.faq-grid{grid-template-columns:1fr;gap:44px}
+  .servicios-intro,.receta-col{position:static}
+  .linea-tiempo{grid-template-columns:1fr;gap:0}
+  .linea-tiempo::before{left:9px;right:auto;top:8px;bottom:30px;width:2px;height:auto}
+  .linea-tiempo li{padding:0 0 30px 52px}
+  .linea-tiempo li::before{top:4px}
+  .linea-tiempo li:last-child::before{left:-6px;top:0}
+  .linea-tiempo li:last-child::after{left:5px;top:8px}
+  .ingreso-grid{grid-template-columns:1fr}
+  .via + .via{border-left:0;border-top:1px solid var(--linea)}
+  .casos-grid{grid-template-columns:1fr;gap:44px;max-width:560px}
+  .hoja:nth-child(2){margin-top:0}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .wrap{padding-left:20px;padding-right:20px}
+  .cabecera .wrap{height:66px;gap:12px}
+  .marca svg{width:44px;height:44px}
+  .marca b{font-size:26px}
+  .marca small{display:none}
+  .cabecera .btn{min-height:42px;padding:0 14px;font-size:15px}
+  .cabecera .btn .largo{display:none}
+  .hero h1{font-size:clamp(52px,15vw,72px)}
+  .acciones .btn{width:100%}
+  .etiqueta-ab{font-size:24px;top:-10px}
+  .trazo{height:100px}
+  .campos{grid-template-columns:1fr}
+  .receta-cab{padding:26px 18px 14px}
+  .receta-cuerpo{padding:14px 18px 6px}
+  .receta-pie{padding:6px 18px 22px;flex-direction:column;align-items:flex-start}
+  .dato{grid-template-columns:78px 1fr}
+  .receta-cab small{font-size:13px;white-space:nowrap}
+  .receta-cab .fecha{font-size:19px}
+  .enviar .largo{display:none}
+  #op-pacientes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  #op-pacientes label{border-radius:14px;padding:8px 10px;font-size:15px;line-height:1.2;gap:8px;min-height:54px}
+  #op-pacientes label svg{width:26px;height:26px}
+  .opciones.sintomas label{border-radius:14px;line-height:1.25}
+  .dato dd{font-size:23px}
+  .columnas-cuidado{grid-template-columns:1fr}
+  .pie .wrap{grid-template-columns:1fr}
+  .flotante{right:16px;bottom:16px;width:56px;height:56px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 64 64">
+      <path d="M50 10.5A28 28 0 0 0 9 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M6.5 30A28 28 0 0 0 15 52" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M57 22a28 28 0 0 1-3 26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="12" y="28" font-family="Caveat, cursive" font-weight="700" font-size="16" fill="currentColor">Dr.</text>
+      <text x="17" y="42" font-family="Caveat, cursive" font-weight="700" font-size="17" fill="currentColor">Shoes</text>
+      <path d="M14 52h12l2-4 3 7 2.5-5h16" fill="none" stroke="#D6342C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.7 1.9 6.6L3 29l7.1-2.2c1.8 1 3.9 1.6 6 1.6 6.9 0 12.5-5.6 12.5-12.5S22.9 3 16 3zm0 22.8c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.2 1.3 1.4-4.1-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.4 9.8 10.2 5 16 5s10.6 4.8 10.6 10.6S21.8 25.8 16 25.8zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.9-1.7-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></symbol>
+  </defs>
+</svg>
+
+<header class="cabecera">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Dr. Shoes, inicio">
+      <svg><use href="#logo"/></svg>
+      <span><b>Dr. Shoes</b><small>Revive tus calzados</small></span>
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#consulta">Consulta</a>
+      <a href="#ingreso">Búsqueda y entrega</a>
+      <a href="#cuidados">Cuidados</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-rojo js-wa" href="#" data-msg="Hola Dr. Shoes! Quiero hacer una consulta sobre mis calzados."><svg><use href="#wa"/></svg><span>Escribinos<span class="largo"> por WhatsApp</span></span></a>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="hero grilla" aria-labelledby="titulo-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="display" id="titulo-hero">Tus calzados <span class="linea2">tienen arreglo.</span></h1>
+      <p class="bajada">Limpieza profunda, reparación y compostura, pintura y cambio de suela. Los pasamos a buscar, los tratamos y te los devolvemos listos para volver a usar.</p>
+      <div class="acciones">
+        <a class="btn btn-rojo" href="#consulta">Hacer una consulta</a>
+        <a class="btn btn-linea" href="#servicios">Ver servicios</a>
+      </div>
+      <p class="hero-nota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Casa central en Lambaré. Búsqueda y entrega a domicilio con agenda previa.</p>
+    </div>
+
+    <div class="comparador-zona">
+      <div class="comparador" id="comparador" style="--x:50%">
+        <div class="capa despues" id="capa-despues"></div>
+        <div class="capa antes" id="capa-antes"></div>
+        <span class="etiqueta-ab a" aria-hidden="true">antes</span>
+        <span class="etiqueta-ab d" aria-hidden="true">después</span>
+        <input type="range" min="0" max="100" value="50" step="1" aria-label="Comparar el calzado antes y después del tratamiento" id="rango">
+        <div class="divisor"><div class="perilla"><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7l-5 6 5 6M17 7l5 6-5 6"/></svg></div></div>
+      </div>
+      <p class="pista" aria-hidden="true"><svg viewBox="0 0 44 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M40 30C34 14 22 6 6 6"/><path d="M12 1L5 6l6 6"/></svg>arrastrá para comparar</p>
+    </div>
+  </div>
+  <svg class="trazo" id="trazo-hero" aria-hidden="true"><path/></svg>
+</section>
+
+<section id="servicios" aria-labelledby="titulo-servicios">
+  <div class="wrap servicios-grid">
+    <div class="servicios-intro">
+      <h2 class="titulo" id="titulo-servicios">Lo que tratamos</h2>
+      <p class="bajada">Zapatillas, zapatos de cuero, gamuza, botas, tacos y sandalias. También camperas de cuero. Si creías que tu calzado estaba perdido, mandanos una foto antes de tirarlo.</p>
+      <a class="btn btn-linea" href="#consulta">Contanos qué le pasa</a>
+    </div>
+    <ul class="lista-servicios">
+      <li>
+        <span class="icono-serv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 17v-5a4 4 0 0 1 8 0v5"/><path d="M7 17h16v4a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3z"/><path d="M10 24v4M15 24v4M20 24v4"/><circle cx="25.5" cy="7" r="2.5"/><circle cx="27" cy="13" r="1.4"/></svg></span>
+        <div><h3>Limpieza profunda</h3><p>Barro, manchas, tinta de una fiesta o el paso del tiempo. Cada material lleva su tratamiento: cuero, gamuza, lona o sintético.</p></div>
+      </li>
+      <li>
+        <span class="icono-serv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 27L23 9"/><ellipse cx="24.5" cy="7.5" rx="2.6" ry="1.4" transform="rotate(-45 24.5 7.5)"/><path d="M25 7c6 6-6 10-2 16 1.6 2.4 5 2 5-1"/></svg></span>
+        <div><h3>Reparación y compostura</h3><p>Costuras abiertas, partes despegadas, tacos gastados y todo el trabajo de zapatería.</p></div>
+      </li>
+      <li>
+        <span class="icono-serv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4s-8 9.5-8 15a8 8 0 0 0 16 0C24 13.5 16 4 16 4z"/><path d="M12.5 20a3.5 3.5 0 0 0 3.5 3.5"/></svg></span>
+        <div><h3>Pintura</h3><p>Recuperamos el color que se gastó o le damos uno nuevo al calzado que ya no usabas.</p></div>
+      </li>
+      <li>
+        <span class="icono-serv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21c0-3 3-4.5 7-4l9 1.2c5 .6 8 2 8 4.8 0 2.4-2.2 3.5-5 3.5H8c-2.6 0-4-2-4-5.5z"/><path d="M5 22.5h22"/><path d="M8 11h6M11 8v6"/></svg></span>
+        <div><h3>Cambio de suela</h3><p>Para suelas gastadas, rotas o despegadas. Tu calzado de siempre, con una base nueva.</p></div>
+      </li>
+      <li>
+        <span class="icono-serv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3v13"/><path d="M13 5h3M16 8h3M13 11h3M16 14h3"/><rect x="12" y="16" width="8" height="7" rx="2"/><circle cx="16" cy="26.5" r="2.5"/></svg></span>
+        <div><h3>Cambio de cierres</h3><p>Botas, botinetas, sandalias y camperas con el cierre trabado o roto.</p></div>
+      </li>
+      <li>
+        <span class="icono-serv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 15h16v10a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3z"/><path d="M7 11h18v4H7z"/><path d="M16 3s-3 3.2-3 5a3 3 0 0 0 6 0c0-1.8-3-5-3-5z"/></svg></span>
+        <div><h3>Hidratación de cuero</h3><p>Mantenimiento para calzados y camperas de cuero, ideal antes de que llegue el frío o antes de guardarlos.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="consulta" id="consulta" aria-labelledby="titulo-consulta">
+  <div class="wrap consulta-grid">
+    <div>
+      <h2 class="titulo" id="titulo-consulta">Hacé tu consulta</h2>
+      <p class="bajada">Contanos qué le pasa a tu calzado y armamos la receta. La mandás por WhatsApp junto con unas fotos y te pasamos el presupuesto.</p>
+      <form class="pasos" id="form-consulta" onsubmit="return false">
+        <fieldset>
+          <legend><span class="n">1</span>¿Quién es el paciente?</legend>
+          <div class="opciones" id="op-pacientes"></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="n">2</span>¿Qué le pasa?</legend>
+          <div class="opciones sintomas" id="op-sintomas"><p class="vacio">Primero elegí el paciente.</p></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="n">3</span>¿Cómo nos lo hacés llegar?</legend>
+          <div class="opciones" id="op-ingreso"></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="n">4</span>Tus datos</legend>
+          <div class="campos">
+            <div class="campo"><label for="f-nombre">Nombre</label><input id="f-nombre" autocomplete="given-name"></div>
+            <div class="campo"><label for="f-barrio">Barrio o ciudad</label><input id="f-barrio" autocomplete="address-level2"></div>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+
+    <div class="receta-col">
+      <article class="receta" aria-labelledby="titulo-receta" aria-live="polite">
+        <div class="receta-cab">
+          <svg aria-hidden="true"><use href="#logo"/></svg>
+          <div><b id="titulo-receta">Dr. Shoes</b><small>Revive tus calzados</small><small>WhatsApp 0991 244 742</small></div>
+          <span class="fecha" id="r-fecha"></span>
+        </div>
+        <div class="receta-cuerpo">
+          <p class="rx" aria-hidden="true">Rx</p>
+          <dl>
+            <div class="dato"><dt>Paciente</dt><dd id="r-paciente" class="pendiente">a elegir</dd></div>
+            <div class="dato"><dt>Síntomas</dt><dd id="r-sintomas" class="pendiente">a completar</dd></div>
+            <div class="dato"><dt>Indicación</dt><dd id="r-indicacion" class="pendiente">la vemos juntos</dd></div>
+            <div class="dato"><dt>Ingreso</dt><dd id="r-ingreso" class="pendiente">a coordinar</dd></div>
+          </dl>
+        </div>
+        <div class="receta-pie">
+          <p>La indicación es orientativa. El tratamiento y el presupuesto los confirmamos al ver las fotos.</p>
+          <div class="firma"><svg viewBox="0 0 130 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 32c8-18 14-26 16-20s-8 22-4 22 12-24 18-22-6 18 0 18 10-14 16-14-4 12 2 12 10-10 16-10 2 8 8 8 12-6 18-8 10 2 14 0"/></svg><span>Dr. Shoes</span></div>
+        </div>
+      </article>
+      <a class="btn btn-rojo enviar" id="enviar" href="#" aria-disabled="true"><svg><use href="#wa"/></svg><span>Enviar la consulta<span class="largo"> por WhatsApp</span></span></a>
+      <p class="aviso-fotos">Después del mensaje, mandanos 2 o 3 fotos del calzado por el mismo chat.</p>
+    </div>
+  </div>
+</section>
+
+<section class="proceso" aria-labelledby="titulo-proceso">
+  <div class="wrap">
+    <h2 class="titulo" id="titulo-proceso">Del ingreso al alta</h2>
+    <p class="bajada">Así trabajamos cada calzado, desde el primer mensaje hasta que vuelve a tus pies.</p>
+    <ol class="linea-tiempo">
+      <li><h3>Consulta</h3><p>Nos escribís por WhatsApp con fotos del calzado.</p></li>
+      <li><h3>Diagnóstico</h3><p>Te decimos qué tratamiento necesita y cuánto cuesta.</p></li>
+      <li><h3>Ingreso</h3><p>Lo pasamos a buscar, lo dejás en un punto de entrega o lo traés a Lambaré.</p></li>
+      <li><h3>Tratamiento</h3><p>Lo analizamos, lo limpiamos o reparamos según lo que necesite.</p></li>
+      <li><h3>Alta</h3><p>Te lo devolvemos listo para volver a usar.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="grilla" id="ingreso" aria-labelledby="titulo-ingreso">
+  <div class="wrap">
+    <h2 class="titulo" id="titulo-ingreso">Tres formas de hacernos llegar tu calzado</h2>
+    <p class="bajada">Elegí la que te quede más cómoda. Del resto nos encargamos nosotros.</p>
+    <div class="ingreso-grid">
+      <div class="via">
+        <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h26v22H4z"/><path d="M30 21h9l7 7v8H30"/><circle cx="13" cy="38" r="4" fill="#fff"/><circle cx="37" cy="38" r="4" fill="#fff"/><path d="M9 21h6l2-4 3 8 2-4h4"/></svg>
+        <h3>Lo pasamos a buscar</h3>
+        <p>Nos mandás tu ubicación y el servicio que necesitás. El delivery retira tu calzado y, cuando está listo, te lo lleva de vuelta.</p>
+        <p>Las búsquedas y entregas se agendan con anticipación.</p>
+      </div>
+      <div class="via">
+        <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 18l18-9 18 9v18l-18 9-18-9z"/><path d="M8 18l18 9 18-9M26 27v18"/><path d="M17 13.5l18 9"/></svg>
+        <h3>Puntos de entrega</h3>
+        <p>Dejás tu calzado en el punto que te quede más cerca, nos avisás y lo buscamos.</p>
+        <p>Te pasamos la lista de puntos por WhatsApp.</p>
+        <span class="sin-costo">sin costo extra</span>
+      </div>
+      <div class="via">
+        <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20l3-11h34l3 11"/><path d="M6 20h40v24H6z"/><path d="M21 44V32h10v12"/><path d="M6 20c0 3 2.2 5 5 5s5-2 5-5c0 3 2.2 5 5 5s5-2 5-5c0 3 2.2 5 5 5s5-2 5-5c0 3 2.2 5 5 5s5-2 5-5"/></svg>
+        <h3>Casa central</h3>
+        <p class="dir">29 de Septiembre casi Arazá N.º 1189, Lambaré</p>
+        <p>Escribinos antes de venir y coordinamos el horario.</p>
+        <a class="enlace" href="https://www.google.com/maps/search/?api=1&amp;query=29+de+Septiembre+1189+Lambar%C3%A9+Paraguay" target="_blank" rel="noopener">Abrir en Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="casos" aria-labelledby="titulo-casos">
+  <div class="wrap">
+    <h2 class="titulo" id="titulo-casos">Lo que más nos llega</h2>
+    <p class="bajada">Cuando creías que todo estaba perdido, casi siempre hay una solución.</p>
+    <div class="casos-grid">
+      <article class="hoja">
+        <span class="clip" aria-hidden="true"></span>
+        <h3>Después de la fiesta</h3>
+        <dl>
+          <dt>Motivo de consulta</dt><dd>Barro, lluvia o tinta pegada en la suela y en todo el calzado después de una fiesta o un concierto.</dd>
+          <dt>Indicación</dt><dd>Análisis del material y limpieza profunda.</dd>
+        </dl>
+        <p class="nota">Disfrutá la fiesta. Del resto nos encargamos nosotros.</p>
+      </article>
+      <article class="hoja">
+        <span class="clip" aria-hidden="true"></span>
+        <h3>Guardados hasta el frío</h3>
+        <dl>
+          <dt>Motivo de consulta</dt><dd>Llega el invierno, sacás tus calzados del ropero y no están como los recordabas.</dd>
+          <dt>Indicación</dt><dd>Limpieza profunda e hidratación del cuero.</dd>
+        </dl>
+        <p class="nota">Nunca des por perdidos a tus favoritos.</p>
+      </article>
+      <article class="hoja">
+        <span class="clip" aria-hidden="true"></span>
+        <h3>La campera de cuero</h3>
+        <dl>
+          <dt>Motivo de consulta</dt><dd>Esa campera que tanto te gusta pasó meses guardada y el cuero se resecó.</dd>
+          <dt>Indicación</dt><dd>Hidratación y mantenimiento antes de que llegue el frío.</dd>
+        </dl>
+        <p class="nota">Que tus prendas de cuero sean eternas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cuidados" id="cuidados" aria-labelledby="titulo-cuidados">
+  <div class="wrap cuidados-grid">
+    <div>
+      <h2 class="titulo" id="titulo-cuidados">Indicaciones para casa</h2>
+      <p class="bajada">Entre visita y visita, estos cuidados hacen que tus calzados y tus prendas de cuero duren mucho más.</p>
+    </div>
+    <div class="columnas-cuidado">
+      <div class="evita">
+        <h3>Evitá</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Lavar tus calzados en el lavarropas.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Limpiar el cuero con agua muy caliente.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Dejar el cuero mucho tiempo al sol.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Dejar pasar el tiempo cuando algo le pasa.</li>
+        </ul>
+      </div>
+      <div class="hace">
+        <h3>Hacé</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Lavalos a mano, con agua tibia, un cepillo de cerdas suaves y un poco de jabón líquido.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Para el cuero, jabón neutro, agua tibia y esponja.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Usá cremas especiales para cuero.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Llevá seguido tus prendas de cuero a un servicio especializado.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="preguntas" aria-labelledby="titulo-faq">
+  <div class="wrap faq-grid">
+    <div>
+      <h2 class="titulo" id="titulo-faq">Preguntas frecuentes</h2>
+      <p class="bajada">Si tu duda no está acá, escribinos por WhatsApp.</p>
+    </div>
+    <div>
+      <details>
+        <summary>¿Cuánto cuesta el servicio?<span class="mas" aria-hidden="true"></span></summary>
+        <p>Depende del calzado, del material y del tratamiento que necesite. Mandanos fotos por WhatsApp y te pasamos el presupuesto antes de empezar.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto tarda?<span class="mas" aria-hidden="true"></span></summary>
+        <p>Cada tratamiento lleva su tiempo. Te confirmamos el plazo junto con el presupuesto.</p>
+      </details>
+      <details>
+        <summary>¿Pasan a buscar el calzado?<span class="mas" aria-hidden="true"></span></summary>
+        <p>Sí. Nos mandás tu ubicación, agendamos el día de búsqueda y, cuando está listo, te lo llevamos de vuelta. También podés dejarlo en un punto de entrega o en la casa central de Lambaré.</p>
+      </details>
+      <details>
+        <summary>¿Dejarlo en un punto de entrega tiene costo?<span class="mas" aria-hidden="true"></span></summary>
+        <p>No, es sin costo extra. Lo dejás en el punto que te quede más cerca, nos avisás y lo buscamos.</p>
+      </details>
+      <details>
+        <summary>¿Trabajan con camperas de cuero?<span class="mas" aria-hidden="true"></span></summary>
+        <p>Sí. Hacemos hidratación y mantenimiento de prendas de cuero, y también cambio de cierres.</p>
+      </details>
+      <details>
+        <summary>¿Puedo cambiarle el color a mi calzado?<span class="mas" aria-hidden="true"></span></summary>
+        <p>Sí, con el servicio de pintura. Contanos qué color querés y mandanos una foto del calzado para ver si el material lo permite.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cierre grilla" aria-labelledby="titulo-cierre">
+  <div class="wrap">
+    <h2 class="display" id="titulo-cierre">Antes de tirarlo, mandanos una foto.</h2>
+    <p class="bajada">Te decimos si tiene arreglo, qué tratamiento necesita y cuánto cuesta.</p>
+    <div class="acciones">
+      <a class="btn btn-rojo js-wa" href="#" data-msg="Hola Dr. Shoes! Les mando fotos de mi calzado para ver si tiene arreglo."><svg><use href="#wa"/></svg>Escribir al 0991 244 742</a>
+      <a class="btn btn-linea" href="https://www.instagram.com/drshoes.py/" target="_blank" rel="noopener">Ver Instagram</a>
+    </div>
+  </div>
+  <svg class="trazo" id="trazo-cierre" aria-hidden="true"><path/></svg>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <div>
+      <a class="marca" href="#inicio" aria-label="Dr. Shoes, volver al inicio"><svg><use href="#logo"/></svg><span><b>Dr. Shoes</b><small>Revive tus calzados</small></span></a>
+      <p style="margin-top:14px">Limpieza profunda, reparación y compostura, pintura y cambio de suela.</p>
+    </div>
+    <div>
+      <p><b>Contacto</b></p>
+      <p>WhatsApp: <a class="js-wa" href="#" data-msg="Hola Dr. Shoes!">0991 244 742</a></p>
+      <p>Instagram: <a href="https://www.instagram.com/drshoes.py/" target="_blank" rel="noopener">@drshoes.py</a></p>
+    </div>
+    <div>
+      <p><b>Casa central</b></p>
+      <p>29 de Septiembre casi Arazá N.º 1189</p>
+      <p>Lambaré, Paraguay</p>
+    </div>
+    <p class="propuesta">Propuesta de diseño para Dr. Shoes. Las ilustraciones se reemplazan por fotos reales de sus trabajos.</p>
+  </div>
+</footer>
+
+<a class="flotante js-wa" href="#" data-msg="Hola Dr. Shoes! Quiero hacer una consulta sobre mis calzados." aria-label="Escribir a Dr. Shoes por WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+const WA = '595991244742';
+const waURL = msg => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+document.querySelectorAll('.js-wa').forEach(a => {
+  a.href = waURL(a.dataset.msg || 'Hola Dr. Shoes!');
+  a.target = '_blank'; a.rel = 'noopener';
+});
+
+/* ---------- Zapatilla ilustrada: antes y después ---------- */
+const UPPER = 'M66 240C58 214 56 178 62 152C66 136 72 128 84 124C120 126 160 140 196 150C214 154 232 150 244 138L262 104C266 96 276 92 286 96L294 104C340 128 390 154 440 170C500 186 556 190 582 204C600 214 604 230 596 242Z';
+const SOLE = 'M54 232L594 232C616 232 626 246 624 258C622 272 608 280 584 280L84 280C62 280 48 272 48 256C48 242 50 234 54 232Z';
+const OJALES = [304,332,360,388,416].map(x => [x, 104 + .452*(x-294) + 12]);
+
+function zapatilla(sucio){
+  const id = sucio ? 's' : 'l';
+  const c = sucio
+    ? {upper:'#D3C5AF', panel:'#C4B399', sole:'#B8A588', mid:'#9F8B6D', out:'#7C6850', trazo:'#3E362D', tab:'#9A5D50', lace:'#AE9F88', costura:'#5B4E40', lengua:'#C9BAA2'}
+    : {upper:'#FFFFFF', panel:'#F4F4F2', sole:'#FFFFFF', mid:'#EFEAE4', out:'#E0D8CD', trazo:'#1C1D22', tab:'#D6342C', lace:'#FFFFFF', costura:'#8A8C92', lengua:'#F7F7F5'};
+  const cordones = OJALES.map(([x,y]) => `<path d="M${x-2} ${y+4}L${x+9} ${y-19}" stroke="${c.trazo}" stroke-width="9" stroke-linecap="round"/><path d="M${x-2} ${y+4}L${x+9} ${y-19}" stroke="${c.lace}" stroke-width="5.2" stroke-linecap="round"/>`).join('');
+  const ojales = OJALES.map(([x,y]) => `<circle cx="${x}" cy="${y}" r="4.4" fill="${c.panel}" stroke="${c.trazo}" stroke-width="2"/>`).join('');
+  const perforado = sucio ? '' : [0,1,2,3,4,5,6,7].map(i => `<circle cx="${548 + (i%4)*11}" cy="${206 + Math.floor(i/4)*11}" r="1.9" fill="#C3C5CA"/>`).join('');
+  const brillos = sucio ? '' : `<g fill="#2D6A5F"><path d="M614 146Q616.24 157.76 628 160Q616.24 162.24 614 174Q611.76 162.24 600 160Q611.76 157.76 614 146Z"/><path d="M576 122Q577.28 128.72 584 130Q577.28 131.28 576 138Q574.72 131.28 568 130Q574.72 128.72 576 122Z"/><path d="M470 130Q470.96 135.04 476 136Q470.96 136.96 470 142Q469.04 136.96 464 136Q469.04 135.04 470 130Z"/></g>`;
+  const mugre = sucio ? `
+    <g clip-path="url(#cp-${id})">
+      <rect x="0" y="0" width="660" height="340" filter="url(#grano-${id})" opacity=".75"/>
+      <path d="M486 196C506 182 548 192 562 210C572 226 550 238 526 234C504 231 474 222 486 196Z" fill="#6B4E33" opacity=".42"/>
+      <path d="M318 176C340 162 380 172 388 190C392 206 360 214 338 208C318 203 306 190 318 176Z" fill="#6B4E33" opacity=".3"/>
+      <path d="M86 184C102 172 132 180 132 200C132 216 102 222 90 212C78 204 76 192 86 184Z" fill="#6B4E33" opacity=".28"/>
+      <path d="M200 176C216 170 232 178 230 192C228 204 210 206 202 198C196 192 194 182 200 176Z" fill="#7A5A3C" opacity=".24"/>
+      <path d="M40 244C90 236 120 250 170 240C230 230 300 252 360 238C420 226 520 250 640 232L640 252C520 268 430 246 360 258C300 268 230 248 170 260C120 268 90 254 40 262Z" fill="#6E5236" opacity=".35"/>
+    </g>
+    <g fill="#5A4330">
+      <circle cx="606" cy="222" r="5"/><circle cx="620" cy="208" r="3"/><circle cx="592" cy="200" r="2.4"/><circle cx="546" cy="172" r="2.2"/>
+      <circle cx="58" cy="226" r="3.4"/><circle cx="46" cy="212" r="2"/><circle cx="458" cy="184" r="2.6"/><circle cx="262" cy="196" r="2"/>
+      <circle cx="632" cy="240" r="4"/><circle cx="40" cy="246" r="3"/>
+    </g>
+    <path d="M470 178C480 190 484 202 484 216M502 184C508 194 510 204 508 218M444 172C450 182 452 190 450 202" stroke="${c.trazo}" stroke-width="1.6" stroke-linecap="round" opacity=".45" fill="none"/>` : `
+    <path d="${UPPER}" fill="url(#sombra-${id})"/>
+    <path d="M92 132C124 136 160 148 188 158" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9" fill="none"/>`;
+  return `<svg viewBox="28 74 616 232" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${sucio ? 'Zapatilla blanca sucia, con barro y manchas' : 'La misma zapatilla limpia y como nueva'}">
+    <defs>
+      <clipPath id="cp-${id}"><path d="${UPPER}"/><path d="${SOLE}"/></clipPath>
+      <clipPath id="cs-${id}"><path d="${SOLE}"/></clipPath>
+      <filter id="grano-${id}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".032" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .33  0 0 0 0 .25  0 0 0 0 .16  0 0 0 -1.7 1.12"/></filter>
+      <linearGradient id="sombra-${id}" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#E4E7E8"/></linearGradient>
+    </defs>
+    <ellipse cx="336" cy="292" rx="292" ry="11" fill="#1C1D22" opacity=".09"/>
+    ${brillos}
+    <path d="M246 140L264 100C270 88 284 84 292 94L300 110L262 152Z" fill="${c.lengua}" stroke="${c.trazo}" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="${UPPER}" fill="${c.upper}"/>
+    <path d="M66 240C58 214 56 178 62 152C66 136 72 128 84 124C104 142 126 188 136 240Z" fill="${c.panel}" stroke="${c.trazo}" stroke-width="2"/>
+    <path d="M294 104C340 128 390 154 440 170L432 192C384 176 334 152 284 128Z" fill="${c.panel}" stroke="${c.trazo}" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M524 186C550 191 570 194 582 204C600 214 604 230 596 242L542 242C548 224 542 202 524 186Z" fill="${c.panel}" stroke="${c.trazo}" stroke-width="2"/>
+    ${perforado}
+    <path d="M58 166C58 146 66 130 82 124L94 130C82 138 76 152 74 170Z" fill="${c.tab}" stroke="${c.trazo}" stroke-width="2" stroke-linejoin="round"/>
+    ${mugre}
+    <path d="M78 156C98 172 118 204 126 236M532 194C548 204 552 222 548 238M196 152C206 180 214 208 218 238M72 226L540 226" stroke="${c.costura}" stroke-width="1.6" stroke-dasharray="4 4" fill="none" stroke-linecap="round"/>
+    <path d="M88 132C124 136 162 148 194 158" stroke="${c.trazo}" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".6"/>
+    <path d="${UPPER}" fill="none" stroke="${c.trazo}" stroke-width="2.8" stroke-linejoin="round"/>
+    ${ojales}
+    ${cordones}
+    <path d="M300 100C282 82 266 94 280 103C288 108 296 105 300 100C310 84 330 88 322 101C317 108 307 105 300 100" fill="${c.lace}" stroke="${c.trazo}" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M300 100C292 116 284 126 276 138M300 100C306 116 308 126 310 140" stroke="${c.trazo}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="${SOLE}" fill="${c.sole}"/>
+    <g clip-path="url(#cs-${id})">
+      <rect x="40" y="250" width="600" height="8" fill="${c.mid}"/>
+      <rect x="40" y="266" width="600" height="20" fill="${c.out}"/>
+      ${sucio ? `<path d="M40 262C110 250 160 274 222 258C284 244 330 272 402 256C462 244 522 268 640 250L640 300L40 300Z" fill="#5A4330" opacity=".7"/><path d="M80 240C110 236 140 244 170 238M380 242C420 236 450 246 500 238" stroke="#5A4330" stroke-width="5" stroke-linecap="round" opacity=".5"/>` : ''}
+    </g>
+    <path d="${SOLE}" fill="none" stroke="${c.trazo}" stroke-width="2.8" stroke-linejoin="round"/>
+  </svg>`;
+}
+document.getElementById('capa-despues').innerHTML = zapatilla(false);
+document.getElementById('capa-antes').innerHTML = zapatilla(true);
+
+const comp = document.getElementById('comparador');
+const rango = document.getElementById('rango');
+rango.addEventListener('input', () => comp.style.setProperty('--x', rango.value + '%'));
+
+/* ---------- Trazo de electrocardiograma ---------- */
+function trazo(svg, opciones){
+  const w = svg.clientWidth || 1200, h = svg.clientHeight || 140;
+  const base = Math.round(h * .62);
+  const alto = h * .5;
+  const inicio = w * (opciones.plano ?? .36);
+  let d = `M0 ${base}L${inicio} ${base}l7 -5l6 9l6 -4l6 0`;
+  let x = inicio + 25 + 80;
+  d += `L${x} ${base}`;
+  const sep = opciones.sep ?? 120;
+  while (x < w - 140){
+    d += `q10 -12 20 0l14 0l5 6l9 ${-alto}l9 ${alto*1.24}l6 ${-alto*0.24 - 6}l16 0q14 -20 28 0l${sep} 0`;
+    x += 20 + 14 + 5 + 9 + 9 + 6 + 16 + 28 + sep;
+  }
+  d += `L${w} ${base}`;
+  svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+  const p = svg.querySelector('path');
+  p.setAttribute('d', d);
+  return p;
+}
+const reducir = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function dibujar(svg, op, animar){
+  const p = trazo(svg, op);
+  if (!animar || reducir) { p.style.strokeDasharray = ''; return; }
+  const L = p.getTotalLength();
+  p.style.transition = 'none';
+  p.style.strokeDasharray = L; p.style.strokeDashoffset = L;
+  p.getBoundingClientRect();
+  p.style.transition = 'stroke-dashoffset 2.8s cubic-bezier(.45,.05,.3,1)';
+  p.style.strokeDashoffset = 0;
+}
+const trazoHero = document.getElementById('trazo-hero');
+const trazoCierre = document.getElementById('trazo-cierre');
+dibujar(trazoHero, {plano:.32}, true);
+dibujar(trazoCierre, {plano:.5, sep:160}, false);
+let rt;
+addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { dibujar(trazoHero, {plano:.32}, false); dibujar(trazoCierre, {plano:.5, sep:160}, false); }, 150); });
+
+/* ---------- Consulta y receta ---------- */
+const ICONOS = {
+  zapatillas:'<path d="M3 22c0-4 1.5-9 4-11l4 1.2c1.6 2.6 4.6 2.8 6.6.6L20 15c3 1.8 6.5 2.6 8.5 4.6V24H3z"/><path d="M3 24h25.5"/><path d="M12.5 15.5l2-1.5M15 17.5l2-1.5"/>',
+  cuero:'<path d="M3 24v-3c0-3 2-5 5-5h6c2-2.6 6-3 9-1.2 2.6 1.6 6 2.4 6 5.2v4z"/><path d="M14 16l3 3M3 24h26"/>',
+  gamuza:'<path d="M3 24v-3.5c0-3 2.6-4.5 6-4.5 5 0 7-2 11-1.4 4.6.6 9 3.4 9 6.4v3z"/><path d="M12 18.5c2 2.4 6 2.4 8 0"/><path d="M3 24h26"/>',
+  botas:'<path d="M9 4h8v13c3.4 1 9.6 1.8 11 5v4H7V8z"/><path d="M7 22h21M9 9h8"/>',
+  tacos:'<path d="M4 13c4 0 8 6.5 14 7.5l8 .8c2.4.2 2.4 3.2 0 3.2H16c-4 0-7-4-9-7l-1 10H5z"/>',
+  campera:'<path d="M11 4l5 4 5-4 6 4 1 20H4L5 8z"/><path d="M16 8v20M11 4l-1 7 3 2M21 4l1 7-3 2"/>'
+};
+const PACIENTES = [
+  {id:'zapatillas', n:'Zapatillas'},
+  {id:'cuero', n:'Zapatos de cuero'},
+  {id:'gamuza', n:'Gamuza o nobuk'},
+  {id:'botas', n:'Botas o botinetas'},
+  {id:'tacos', n:'Tacos o sandalias'},
+  {id:'campera', n:'Campera de cuero'}
+];
+const CUERO = ['cuero','botas','tacos','campera'];
+const SINTOMAS = [
+  {id:'sucio', n:'Está sucio o manchado', t:['limpieza']},
+  {id:'fiesta', n:'Barro, bebida o tinta de una fiesta', t:['limpieza']},
+  {id:'guardado', n:'Estuvo guardado mucho tiempo', t:['limpieza','hidratacion']},
+  {id:'reseco', n:'El cuero está reseco o agrietado', t:['hidratacion'], solo:CUERO},
+  {id:'color', n:'El color está gastado o lo quiero cambiar', t:['pintura']},
+  {id:'suela', n:'La suela está gastada o despegada', t:['suela'], no:['campera']},
+  {id:'roto', n:'Una costura abierta o algo despegado', t:['reparacion']},
+  {id:'taco', n:'El taco está gastado', t:['reparacion'], solo:['tacos','botas','cuero']},
+  {id:'cierre', n:'El cierre no funciona', t:['cierre'], solo:['botas','tacos','campera']},
+  {id:'nose', n:'No sé, quiero que lo revisen', t:['revision']}
+];
+const TRAT = {limpieza:'Limpieza profunda', hidratacion:'Hidratación de cuero', pintura:'Pintura', suela:'Cambio de suela', reparacion:'Reparación y compostura', cierre:'Cambio de cierre', revision:'Revisión por fotos'};
+const INGRESOS = [
+  {id:'buscar', n:'Que lo pasen a buscar', r:'Búsqueda a domicilio'},
+  {id:'punto', n:'Lo dejo en un punto de entrega', r:'Punto de entrega'},
+  {id:'casa', n:'Lo llevo a Lambaré', r:'Casa central, Lambaré'}
+];
+
+const estado = {paciente:null, sintomas:new Set(), ingreso:null};
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+
+function opcion(tipo, name, valor, texto, icono){
+  const id = name + '-' + valor;
+  const svg = icono ? `<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icono}</svg>` : '';
+  return `<div class="opcion"><input type="${tipo}" name="${name}" id="${id}" value="${valor}"><label for="${id}">${svg}${texto}</label></div>`;
+}
+$('op-pacientes').innerHTML = PACIENTES.map(p => opcion('radio','paciente',p.id,p.n,ICONOS[p.id])).join('');
+$('op-ingreso').innerHTML = INGRESOS.map(i => opcion('radio','ingreso',i.id,i.n)).join('');
+
+function pintarSintomas(){
+  const p = estado.paciente;
+  const lista = SINTOMAS.filter(s => (!s.solo || s.solo.includes(p)) && (!s.no || !s.no.includes(p)));
+  [...estado.sintomas].forEach(id => { if (!lista.some(s => s.id === id)) estado.sintomas.delete(id); });
+  $('op-sintomas').innerHTML = lista.map(s => opcion('checkbox','sintoma',s.id,s.n)).join('');
+  estado.sintomas.forEach(id => { const el = $('sintoma-' + id); if (el) el.checked = true; });
+}
+
+function tratamientos(){
+  const t = [];
+  SINTOMAS.filter(s => estado.sintomas.has(s.id)).forEach(s => {
+    s.t.forEach(k => {
+      if (k === 'hidratacion' && !CUERO.includes(estado.paciente)) return;
+      if (!t.includes(k)) t.push(k);
+    });
+  });
+  if (t.length > 1) { const i = t.indexOf('revision'); if (i > -1) t.splice(i,1); }
+  return t.map(k => TRAT[k]);
+}
+
+function poner(id, html, pendiente){
+  const el = $(id);
+  el.innerHTML = html;
+  el.classList.toggle('pendiente', !!pendiente);
+}
+
+function actualizar(){
+  const p = PACIENTES.find(x => x.id === estado.paciente);
+  const sint = SINTOMAS.filter(s => estado.sintomas.has(s.id)).map(s => s.n);
+  const trat = tratamientos();
+  const ing = INGRESOS.find(x => x.id === estado.ingreso);
+  poner('r-paciente', p ? esc(p.n) : 'a elegir', !p);
+  poner('r-sintomas', sint.length ? '<ul>' + sint.map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>' : 'a completar', !sint.length);
+  poner('r-indicacion', trat.length ? '<ul class="indicacion">' + trat.map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>' : 'la vemos juntos', !trat.length);
+  poner('r-ingreso', ing ? esc(ing.r) : 'a coordinar', !ing);
+
+  const listo = !!p;
+  const btn = $('enviar');
+  btn.setAttribute('aria-disabled', listo ? 'false' : 'true');
+  const nombre = $('f-nombre').value.trim();
+  const barrio = $('f-barrio').value.trim();
+  const lineas = ['Hola Dr. Shoes! Quiero hacer una consulta.'];
+  if (p) lineas.push('Paciente: ' + p.n);
+  if (sint.length) lineas.push('Qué le pasa: ' + sint.join('; '));
+  if (trat.length) lineas.push('Indicación sugerida: ' + trat.join(', '));
+  if (ing) lineas.push('Ingreso: ' + ing.r);
+  if (barrio) lineas.push('Barrio o ciudad: ' + barrio);
+  if (nombre) lineas.push('Mi nombre: ' + nombre);
+  lineas.push('Ahora les mando fotos del calzado.');
+  btn.href = listo ? waURL(lineas.join('\n')) : '#consulta';
+  if (listo) { btn.target = '_blank'; btn.rel = 'noopener'; } else { btn.removeAttribute('target'); }
+}
+
+$('form-consulta').addEventListener('change', e => {
+  const t = e.target;
+  if (t.name === 'paciente') { estado.paciente = t.value; pintarSintomas(); }
+  if (t.name === 'sintoma') { t.checked ? estado.sintomas.add(t.value) : estado.sintomas.delete(t.value); }
+  if (t.name === 'ingreso') { estado.ingreso = t.value; }
+  actualizar();
+});
+$('form-consulta').addEventListener('input', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'radio' && e.target.type !== 'checkbox') actualizar(); });
+$('enviar').addEventListener('click', e => {
+  if ($('enviar').getAttribute('aria-disabled') === 'true') {
+    e.preventDefault();
+    const primero = document.querySelector('#op-pacientes input');
+    primero.focus();
+  }
+});
+$('r-fecha').textContent = new Date().toLocaleDateString('es-PY', {day:'numeric', month:'numeric', year:'numeric'});
+actualizar();
+</script>
+</body>
+</html>
